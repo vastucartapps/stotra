@@ -46,3 +46,12 @@ test("sign-in only ever returns somewhere on this site", () => {
     assert.equal(safeReturnTo(bad), "/admin");
   }
 });
+
+test("roles are taken from where the identity service actually puts them", () => {
+  // Who they are is in the identity token; their roles are in the access token. Reading the identity token
+  // alone found no roles at all, so an administrator was refused their own admin.
+  const id = { sub: "u1", email: "a@b.in", name: "A" };
+  const access = { realm_access: { roles: ["admin"] } };
+  assert.deepEqual(identityFromClaims({ ...id, ...access })?.roles, ["admin"]);
+  assert.deepEqual(identityFromClaims(id)?.roles, []);
+});

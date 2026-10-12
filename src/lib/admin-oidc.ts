@@ -96,26 +96,28 @@ export async function completeLogin(
     cache: "no-store",
   });
   if (!res.ok) throw new SignInError("token_exchange", `Identity service answered ${res.status}`);
-  const tok = (await res.json()) as { id_token?: string };
-  if (!tok.id_token) throw new SignInError("token_exchange", "No identity token returned");
+  const tok = (await res.json()) as { id_token?: string; access_token?: string };
+  if (!tok.id_token || !tok.access_token) throw new SignInError("token_exchange", "The reply was incomplete");
 
   const getKey = deps.getKey ?? createRemoteJWKSet(new URL(disc.jwks_uri));
-  let claims: Record<string, unknown>;
+  let id: Record<string, unknown>;
+  let access: Record<string, unknown>;
   try {
-    claims = (
-      await jwtVerify(tok.id_token, getKey, {
-        issuer: cfg.issuer,
-        audience: cfg.clientId,
-        algorithms: ["RS256"],
-      })
+    // Who they are is in the identity token; what they may do is in the access token, which is where the
+    // identity service puts a person's realm roles.
+    id = (
+      await jwtVerify(tok.id_token, getKey, { issuer: cfg.issuer, audience: cfg.clientId, algorithms: ["RS256"] })
     ).payload as Record<string, unknown>;
+    access = (await jwtVerify(tok.access_token, getKey, { issuer: cfg.issuer, algorithms: ["RS256"] }))
+      .payload as Record<string, unknown>;
   } catch (e) {
-    throw new SignInError("token_invalid", e instanceof Error ? e.message : "Identity token failed verification");
+    throw new SignInError("token_invalid", e instanceof Error ? e.message : "A token failed verification");
   }
 
-  if (claims.nonce !== input.nonce) throw new SignInError("nonce", "Identity token was for a different sign-in");
+  if (id.nonce !== input.nonce) throw new SignInError("nonce", "That token was for a different sign-in");
+  if (id.sub !== access.sub) throw new SignInError("token_invalid", "The two tokens describe different people");
 
-  const who = identityFromClaims(claims);
+  const who = identityFromClaims({ ...id, realm_access: access.realm_access });
   if (!who) throw new SignInError("no_email", "The identity service gave no verified address for this person");
   if (!mayUseAdmin(who.roles)) throw new SignInError("not_allowed", "This account may not edit the library");
 
