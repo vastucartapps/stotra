@@ -4,7 +4,6 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Menu, X, Search, ChevronDown } from "lucide-react";
-import { NETWORK_LINKS } from "@/data/ecosystem";
 import { DEITIES } from "@/data/deities";
 import { cn } from "@/lib/utils";
 
@@ -20,58 +19,12 @@ const NAV_LINKS = [
   { label: "All Stotras", href: "/stotra" },
 ];
 
-const ECOSYSTEM_NAV = [
-  { label: "VastuCart", href: NETWORK_LINKS.home },
-  { label: "Store", href: NETWORK_LINKS.store },
-  { label: "Kundali", href: NETWORK_LINKS.kundali },
-  { label: "Horoscope", href: NETWORK_LINKS.horoscope },
-  { label: "Tarot", href: NETWORK_LINKS.tarot },
-  { label: "Blog", href: NETWORK_LINKS.blog },
-  { label: "Muhurta", href: NETWORK_LINKS.muhurta },
-];
-
 export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isDeityDropdownOpen, setIsDeityDropdownOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-50">
-      {/* ── Row 1: Ecosystem Bar ── */}
-      <div className="bg-brand text-text-on-dark">
-        <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-8 text-xs">
-            <div className="hidden md:flex items-center gap-1">
-              <span className="text-white/60 mr-1">Explore:</span>
-              {ECOSYSTEM_NAV.map((link, i) => (
-                <span key={link.label} className="flex items-center">
-                  {i > 0 && <span className="text-white/30 mx-1">|</span>}
-                  <a
-                    href={link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-white/80 hover:text-white transition-colors duration-200"
-                  >
-                    {link.label}
-                  </a>
-                </span>
-              ))}
-            </div>
-            <div className="md:hidden text-white/60 text-xs">
-              VastuCart Ecosystem
-            </div>
-            <a
-              href={NETWORK_LINKS.store}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-1.5 bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full transition-colors duration-200 text-white/90 hover:text-white"
-            >
-              <span className="text-gold-light">&#9733;</span>
-              <span>Visit Store</span>
-            </a>
-          </div>
-        </div>
-      </div>
-
       {/* ── Row 2: Main Navigation ── */}
       <div className="glass border-b border-border/60">
         <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
@@ -191,26 +144,6 @@ export function Navbar() {
                 </Link>
               ))}
             </nav>
-            {/* Ecosystem Links Mobile */}
-            <div className="mt-4 pt-4 border-t border-border-light">
-              <p className="px-4 text-xs text-text-muted uppercase tracking-wider mb-2">
-                Explore VastuCart
-              </p>
-              <div className="grid grid-cols-2 gap-1">
-                {ECOSYSTEM_NAV.map((link) => (
-                  <a
-                    key={link.label}
-                    href={link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => setIsMobileMenuOpen(false)}
-                    className="px-4 py-2 rounded-lg text-xs text-text-light hover:bg-cream-mid hover:text-brand transition-colors duration-150"
-                  >
-                    {link.label}
-                  </a>
-                ))}
-              </div>
-            </div>
           </div>
         </div>
       )}

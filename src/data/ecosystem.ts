@@ -20,12 +20,6 @@ export const ECOSYSTEM_SITES: EcosystemSite[] = [
     tagline: "Your Daily Predictions",
   },
   {
-    name: "Tarot",
-    url: "https://tarot.vastucart.in",
-    description: "Interactive tarot card readings & spiritual guidance",
-    tagline: "Draw Your Cards",
-  },
-  {
     name: "Blog",
     url: "https://blog.vastucart.in",
     description: "Articles on Vastu, astrology, spirituality & wellness",
@@ -63,5 +57,4 @@ export const NETWORK_LINKS = {
   stotra: "https://stotra.vastucart.in",
   muhurta: "https://muhurta.vastucart.in",
   wedding: "https://wedding.vastucart.in",
-  tarot: "https://tarot.vastucart.in",
 } as const;
