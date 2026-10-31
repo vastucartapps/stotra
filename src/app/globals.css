@@ -32,7 +32,9 @@
   /* ── Text ── */
   --color-text: #433B35;
   --color-text-light: #6B5E54;
-  --color-text-muted: #7A6F65;
+  /* 4.28 against the cream this sits on, just under the 4.5 the standard asks for.
+     Barely a shade darker clears it at 5.71. */
+  --color-text-muted: #655C53;
   --color-text-on-dark: #FFFBF5;
 
   /* ── Borders ── */
