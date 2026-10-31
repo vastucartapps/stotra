@@ -65,10 +65,10 @@ export function GitaShlokaCard({
             {/* ── Row 1: Label */}
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl flex items-center justify-center" style={{ background: 'linear-gradient(135deg, #013f47, #01303a)' }}>
-                <span className="text-lg font-serif" style={{ color: '#DAA520' }}>&#x0950;</span>
+                <span className="text-lg font-serif" style={{ color: 'var(--color-gold-ink)' }}>&#x0950;</span>
               </div>
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.15em]" style={{ color: '#DAA520' }}>
+                <p className="text-xs font-bold uppercase tracking-[0.15em]" style={{ color: 'var(--color-gold-ink)' }}>
                   Gita Shloka of the Day
                 </p>
                 <p className="text-[10px] text-text-muted mt-0.5">
@@ -119,7 +119,7 @@ export function GitaShlokaCard({
 
               {/* Commentary */}
               <div className="bg-gold/5 rounded-xl border border-gold/15 p-5">
-                <p className="text-xs font-semibold uppercase tracking-wider mb-2.5" style={{ color: '#DAA520' }}>Commentary</p>
+                <p className="text-xs font-semibold uppercase tracking-wider mb-2.5" style={{ color: 'var(--color-gold-ink)' }}>Commentary</p>
                 <p className="text-sm text-text-light leading-relaxed">
                   {commentary || `This verse from Chapter ${chapterNumber} (${chapterTitle}) illuminates a key teaching of Lord Krishna in the Bhagavad Gita.`}
                 </p>
