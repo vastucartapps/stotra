@@ -41,7 +41,7 @@ export function StotraCard({ stotra }: { stotra: StotraCardSummary }) {
             {stotra.verseCount} verses
           </span>
         </div>
-        <span className="text-xs font-medium text-saffron group-hover:text-orange transition-colors">
+        <span className="text-xs font-medium text-saffron-ink group-hover:text-orange transition-colors">
           Read &rarr;
         </span>
       </div>

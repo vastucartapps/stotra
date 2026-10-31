@@ -32,7 +32,7 @@ export function Sidebar({ relatedStotras }: SidebarProps) {
 
       {/* Kundali Promo */}
       <div className="bg-white rounded-xl border border-border-light p-5">
-        <p className="text-xs text-saffron font-semibold uppercase tracking-wider mb-2">
+        <p className="text-xs text-saffron-ink font-semibold uppercase tracking-wider mb-2">
           Kundali by VastuCart
         </p>
         <p className="font-serif font-semibold text-brand mb-2">

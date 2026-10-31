@@ -90,7 +90,7 @@ export function GitaShlokaCard({
                 </div>
                 <div className="mt-5 flex items-center justify-center gap-3">
                   <div className="w-12 h-px bg-gradient-to-r from-transparent to-gold/40" />
-                  <span className="text-gold/50 text-xs">&#x0965;</span>
+                  <span className="text-gold-ink/50 text-xs">&#x0965;</span>
                   <div className="w-12 h-px bg-gradient-to-l from-transparent to-gold/40" />
                 </div>
                 <p className="text-white/40 text-xs mt-3 italic">

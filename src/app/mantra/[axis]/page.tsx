@@ -78,7 +78,7 @@ export default async function MantraAxisHub({
             <h2 className="font-serif text-lg font-semibold text-brand group-hover:text-brand-light">{m.name.en}</h2>
             {m.name.hi && <p className="devanagari-heading text-sm text-text-muted mt-0.5">{m.name.hi}</p>}
             <p className="text-sm text-text-muted mt-2 line-clamp-3">{m.whatIs.slice(0, 140)}…</p>
-            <span className="inline-block mt-3 text-xs font-medium text-saffron group-hover:text-orange">View mantra →</span>
+            <span className="inline-block mt-3 text-xs font-medium text-saffron-ink group-hover:text-orange">View mantra →</span>
           </Link>
         ))}
       </div>

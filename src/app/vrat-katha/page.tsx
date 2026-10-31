@@ -74,7 +74,7 @@ export default function VratKathaPage() {
 
           <div className="flex items-center gap-3 mb-6">
             <div className="w-8 h-[2px] bg-saffron" />
-            <span className="text-saffron text-xs font-bold uppercase tracking-[0.2em]">
+            <span className="text-saffron-ink text-xs font-bold uppercase tracking-[0.2em]">
               व्रत कथा संग्रह
             </span>
           </div>
@@ -82,7 +82,7 @@ export default function VratKathaPage() {
           <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
             Vrat Katha
           </h1>
-          <p className="devanagari-heading text-2xl md:text-3xl mb-6" style={{ color: '#FF9933' }}>
+          <p className="devanagari-heading text-2xl md:text-3xl mb-6" style={{ color: '#A85200' }}>
             सम्पूर्ण व्रत कथा संग्रह
           </p>
           <p className="text-white/70 text-base md:text-lg leading-relaxed max-w-2xl mb-6">
@@ -208,7 +208,7 @@ export default function VratKathaPage() {
                           <span>&middot;</span>
                           <span>{katha!.readingTimeMinutes}m</span>
                         </div>
-                        <span className="text-xs font-medium text-saffron group-hover:text-orange transition-colors flex-shrink-0">
+                        <span className="text-xs font-medium text-saffron-ink group-hover:text-orange transition-colors flex-shrink-0">
                           Read &rarr;
                         </span>
                       </Link>

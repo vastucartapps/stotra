@@ -55,7 +55,7 @@ export function StotraOfTheDay({ calendar }: Props) {
           <div>
             <div className="flex items-center gap-3 mb-8">
               <div className="w-8 h-[2px] bg-saffron" />
-              <span className="text-saffron text-xs font-bold uppercase tracking-[0.2em]">
+              <span className="text-saffron-ink text-xs font-bold uppercase tracking-[0.2em]">
                 Stotra of the Day
               </span>
             </div>
@@ -63,7 +63,7 @@ export function StotraOfTheDay({ calendar }: Props) {
             <h3 className="font-serif text-4xl md:text-5xl lg:text-[3.5rem] font-bold text-white leading-[1.15] mb-2">
               {sotd.titleEn}
             </h3>
-            <p className="devanagari-heading text-2xl md:text-3xl mb-8" style={{ color: "#FF9933" }}>
+            <p className="devanagari-heading text-2xl md:text-3xl mb-8" style={{ color: "#A85200" }}>
               {sotd.title}
             </p>
 
@@ -123,7 +123,7 @@ export function StotraOfTheDay({ calendar }: Props) {
 
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-saffron/20 backdrop-blur-sm rounded-2xl border border-saffron/20 p-5">
-                <p className="text-saffron text-3xl font-bold font-serif">{sotd.verseCount}</p>
+                <p className="text-saffron-ink text-3xl font-bold font-serif">{sotd.verseCount}</p>
                 <p className="text-white/60 text-xs mt-1">Sacred verses</p>
               </div>
               <div className="bg-white/[0.07] backdrop-blur-sm rounded-2xl border border-white/[0.1] p-5">
@@ -136,10 +136,10 @@ export function StotraOfTheDay({ calendar }: Props) {
             </div>
 
             <div className="bg-white/[0.05] backdrop-blur-sm rounded-2xl border border-white/[0.08] p-6">
-              <p className="devanagari text-saffron/80 text-base leading-[2] italic line-clamp-4">
+              <p className="devanagari text-saffron-ink/80 text-base leading-[2] italic line-clamp-4">
                 &ldquo;{firstVerses}&rdquo;
               </p>
-              <p className="text-saffron text-xs font-medium mt-3">&mdash; {sotd.source}</p>
+              <p className="text-saffron-ink text-xs font-medium mt-3">&mdash; {sotd.source}</p>
             </div>
           </div>
         </div>

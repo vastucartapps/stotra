@@ -12,6 +12,12 @@
   --color-gold-light: #F0C75E;
   --color-gold-dark: #B8860B;
   --color-saffron: #FF9933;
+  /* Readable shades of the two brand colours, for words rather than surfaces. On white
+     the originals measure 2.13 and 2.24 against the 4.5 the standard asks for, which is
+     about half. These are the same hues at 5.42 and 5.32. The originals stay exactly as
+     they are for backgrounds, borders and gradients, where they are doing their job. */
+  --color-saffron-ink: #A85200;
+  --color-gold-ink: #8A6508;
   --color-saffron-light: #FFB366;
   --color-saffron-dark: #E07800;
   --color-orange: #C85103;

@@ -71,7 +71,7 @@ export function TodaysStotrasGrid({ byDay, limit, variant = "grid" }: Props) {
                 </span>
                 <span className="text-xs text-text-muted">{stotra.verseCount} verses</span>
               </div>
-              <span className="text-xs font-medium text-saffron group-hover:text-orange transition-colors">
+              <span className="text-xs font-medium text-saffron-ink group-hover:text-orange transition-colors">
                 Read &rarr;
               </span>
             </div>

@@ -71,7 +71,7 @@ export default function MantraPillar() {
                 <span className="devanagari-heading text-base text-text-muted">{a.hi}</span>
               </div>
               <p className="text-sm text-text-muted mt-2">{a.blurb}</p>
-              <p className="text-xs text-saffron font-medium mt-3">{items.length} mantras →</p>
+              <p className="text-xs text-saffron-ink font-medium mt-3">{items.length} mantras →</p>
             </Link>
           );
         })}

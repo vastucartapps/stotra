@@ -90,11 +90,11 @@ export default function Home() {
           <div className="text-center max-w-3xl mx-auto">
             <TodayDayBadge
               days={byDay.days}
-              className="text-saffron text-sm font-semibold uppercase tracking-[0.2em] mb-4 block"
+              className="text-saffron-ink text-sm font-semibold uppercase tracking-[0.2em] mb-4 block"
             />
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
               Sacred Hindu Prayers
-              <span className="block mt-2 gradient-text-gold" style={{ WebkitTextFillColor: "transparent", backgroundImage: "linear-gradient(135deg, #DAA520, #FF9933)", WebkitBackgroundClip: "text" }}>
+              <span className="block mt-2 gradient-text-gold-ink" style={{ WebkitTextFillColor: "transparent", backgroundImage: "linear-gradient(135deg, #DAA520, #FF9933)", WebkitBackgroundClip: "text" }}>
                 & Divine Hymns
               </span>
             </h1>
@@ -315,7 +315,7 @@ export default function Home() {
                 <p className="text-sm text-text-light leading-relaxed mb-4">{t.summary}</p>
                 <Link
                   href={t.link}
-                  className="text-sm font-medium text-saffron hover:text-orange transition-colors"
+                  className="text-sm font-medium text-saffron-ink hover:text-orange transition-colors"
                 >
                   {t.linkLabel} &rarr;
                 </Link>
@@ -346,7 +346,7 @@ export default function Home() {
                   <div className="w-8 h-[2px] bg-gradient-to-r from-gold to-saffron" />
                   <span className="text-xs font-bold uppercase tracking-[0.15em]" style={{ color: '#DAA520' }}>श्रीमद्भगवद्गीता</span>
                 </div>
-                <h3 className="font-serif text-2xl md:text-3xl font-bold text-white mb-2 group-hover:text-gold transition-colors duration-300">
+                <h3 className="font-serif text-2xl md:text-3xl font-bold text-white mb-2 group-hover:text-gold-ink transition-colors duration-300">
                   Bhagavad Gita
                 </h3>
                 <p className="text-white/50 text-sm leading-relaxed mb-6 max-w-sm">
@@ -375,7 +375,7 @@ export default function Home() {
                   <div className="w-8 h-[2px] bg-gradient-to-r from-gold to-saffron" />
                   <span className="text-xs font-bold uppercase tracking-[0.15em]" style={{ color: '#DAA520' }}>व्रत कथा संग्रह</span>
                 </div>
-                <h3 className="font-serif text-2xl md:text-3xl font-bold text-white mb-2 group-hover:text-gold transition-colors duration-300">
+                <h3 className="font-serif text-2xl md:text-3xl font-bold text-white mb-2 group-hover:text-gold-ink transition-colors duration-300">
                   Vrat Katha
                 </h3>
                 <p className="text-white/50 text-sm leading-relaxed mb-6 max-w-sm">
@@ -445,7 +445,7 @@ export default function Home() {
                 </p>
                 <p className="font-serif text-sm font-semibold text-text mt-1">{s.name}</p>
                 <p className="text-[11px] text-text-muted mt-2">{s.meta}</p>
-                <span className="text-xs font-medium text-saffron group-hover:text-orange transition-colors mt-3 inline-block">
+                <span className="text-xs font-medium text-saffron-ink group-hover:text-orange transition-colors mt-3 inline-block">
                   Read {s.name} &rarr;
                 </span>
               </Link>
@@ -468,7 +468,7 @@ export default function Home() {
           <div className="text-center mb-10">
             <TodayDayBadge
               days={byDay.days}
-              className="text-saffron text-sm font-semibold uppercase tracking-wider mb-2 block"
+              className="text-saffron-ink text-sm font-semibold uppercase tracking-wider mb-2 block"
             />
             <h2 className="font-serif text-3xl font-bold text-brand">
               Today&apos;s Recommended Stotras
@@ -540,7 +540,7 @@ export default function Home() {
                 <p className="text-sm text-text-muted leading-relaxed mb-3">
                   {site.description}
                 </p>
-                <span className="text-xs font-medium text-saffron group-hover:text-orange transition-colors">
+                <span className="text-xs font-medium text-saffron-ink group-hover:text-orange transition-colors">
                   {site.tagline} &rarr;
                 </span>
               </a>

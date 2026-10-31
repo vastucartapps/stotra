@@ -66,12 +66,12 @@ export default function GitaPage() {
             <div className="flex-1">
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-8 h-[2px] bg-saffron" />
-                <span className="text-saffron text-xs font-bold uppercase tracking-[0.2em]">श्रीमद्भगवद्गीता</span>
+                <span className="text-saffron-ink text-xs font-bold uppercase tracking-[0.2em]">श्रीमद्भगवद्गीता</span>
               </div>
               <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
                 Bhagavad Gita
               </h1>
-              <p className="devanagari-heading text-2xl md:text-3xl mb-6" style={{ color: '#FF9933' }}>
+              <p className="devanagari-heading text-2xl md:text-3xl mb-6" style={{ color: '#A85200' }}>
                 श्रीमद्भगवद्गीता — सम्पूर्ण श्लोकार्थ सहित
               </p>
               <p className="text-white/70 text-base md:text-lg leading-relaxed max-w-2xl mb-8">
@@ -103,7 +103,7 @@ export default function GitaPage() {
               </div>
               <div className="grid grid-cols-3 gap-3">
                 <div className="bg-saffron/20 backdrop-blur-sm rounded-xl border border-saffron/20 p-4 text-center">
-                  <p className="text-saffron text-2xl font-bold font-serif">18</p>
+                  <p className="text-saffron-ink text-2xl font-bold font-serif">18</p>
                   <p className="text-white/60 text-[10px] mt-0.5">Chapters</p>
                 </div>
                 <div className="bg-white/[0.07] backdrop-blur-sm rounded-xl border border-white/[0.1] p-4 text-center">
@@ -155,7 +155,7 @@ export default function GitaPage() {
                   </div>
                   <div className="flex items-center justify-between mt-4 pt-3 border-t border-border-light">
                     <span className="text-xs text-text-muted">{ch.verseCount} verses</span>
-                    <span className="text-xs font-medium text-saffron group-hover:text-orange transition-colors">
+                    <span className="text-xs font-medium text-saffron-ink group-hover:text-orange transition-colors">
                       Read Verse by Verse &rarr;
                     </span>
                   </div>
