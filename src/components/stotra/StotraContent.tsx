@@ -289,10 +289,13 @@ export function StotraContent({ stotra, deity, companionStotras }: StotraContent
         </div>
       )}
 
-      {/* About This Stotra */}
+      {/* About This Stotra. The id is what the graph's TL;DR node and the speakable hint point at: the
+          page opens with the hymn in Devanagari, so this is the only passage here a search result or an
+          assistant can quote. The heading stays in plain language; the machine-facing name lives in the
+          structured data, where machines read. */}
       {stotra.description && (
         <div className="mx-6 md:mx-8 mt-6">
-          <div className="bg-cream rounded-xl border border-border-light p-5 md:p-6">
+          <section id="tldr" className="bg-cream rounded-xl border border-border-light p-5 md:p-6">
             <h2 className="font-serif text-sm font-semibold text-brand uppercase tracking-wider mb-3">
               About {stotra.titleEn}
             </h2>
@@ -301,7 +304,7 @@ export function StotraContent({ stotra, deity, companionStotras }: StotraContent
                 <p key={i}>{para}</p>
               ))}
             </div>
-          </div>
+          </section>
         </div>
       )}
 

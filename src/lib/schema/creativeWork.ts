@@ -4,6 +4,7 @@
  *   #work    = CreativeWork (the ancient stotra text itself)
  *   #breadcrumb = BreadcrumbList
  */
+import { shortAnswerOf } from "../short-answer";
 import {
   STOTRA_BASE,
   STOTRA_WEBSITE_ID,
@@ -95,6 +96,8 @@ export function buildStotraPageGraph(
   const articleId = `${STOTRA_BASE}/stotra/${stotra.slug}#article`;
   const workId = `${STOTRA_BASE}/stotra/${stotra.slug}#work`;
   const breadcrumbId = `${STOTRA_BASE}/stotra/${stotra.slug}#breadcrumb`;
+  const tldrId = `${STOTRA_BASE}/stotra/${stotra.slug}#tldr`;
+  const speakableId = `${STOTRA_BASE}/stotra/${stotra.slug}#speakable`;
   const deityId = `${STOTRA_BASE}/stotra/${stotra.slug}#deity`;
   const deitySlug = deity?.slug || stotra.deity;
   const deityName = deity?.name || stotra.deity;
@@ -206,8 +209,33 @@ export function buildStotraPageGraph(
     ],
   };
 
+  // The one passage on this page a machine can quote. The page opens with the hymn in Devanagari, which
+  // answers nobody's question about what the hymn is; the curated description does, and until now it
+  // reached no search result and no assistant. `text` is exactly the sentences the reader sees under the
+  // About heading and `cssSelector` says which element holds them, so the two can be checked against each
+  // other. The reader-facing heading stays in plain language; TL;DR is the name machines index under.
+  const answer = shortAnswerOf(stotra);
+  const answerNodes = answer
+    ? [
+        {
+          "@type": "WebPageElement",
+          "@id": tldrId,
+          name: "TL;DR",
+          alternateName: `About ${stotra.titleEn}`,
+          text: answer.text,
+          cssSelector: "#tldr",
+          isPartOf: { "@id": articleId },
+        },
+        {
+          "@type": "SpeakableSpecification",
+          "@id": speakableId,
+          cssSelector: ["#tldr"],
+        },
+      ]
+    : [];
+
   return {
     "@context": "https://schema.org",
-    "@graph": [articleNode, workNode, deityNode, breadcrumbNode],
+    "@graph": [articleNode, workNode, deityNode, breadcrumbNode, ...answerNodes],
   };
 }
