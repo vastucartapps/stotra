@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import type { Stotra } from "@/types";
 
@@ -8,16 +8,17 @@ export default function ManageStotraPage() {
   const [stotras, setStotras] = useState<Stotra[]>([]);
   const [loading, setLoading] = useState(true);
 
-  useEffect(() => {
-    loadStotras();
-  }, []);
-
-  async function loadStotras() {
+  const loadStotras = useCallback(async () => {
     const res = await fetch("/api/admin/stotras");
     const data = await res.json();
     setStotras(Array.isArray(data) ? data : []);
     setLoading(false);
-  }
+  }, []);
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- initial fetch of admin data on mount
+    void loadStotras();
+  }, [loadStotras]);
 
   async function handleDelete(slug: string, title: string) {
     if (!confirm(`Delete "${title}"? This cannot be undone.`)) return;

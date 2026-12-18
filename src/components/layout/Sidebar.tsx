@@ -32,7 +32,7 @@ export function Sidebar({ relatedStotras }: SidebarProps) {
 
       {/* Kundali Promo */}
       <div className="bg-white rounded-xl border border-border-light p-5">
-        <p className="text-xs text-saffron font-semibold uppercase tracking-wider mb-2">
+        <p className="text-xs text-saffron-dark font-semibold uppercase tracking-wider mb-2">
           Kundali by VastuCart
         </p>
         <p className="font-serif font-semibold text-brand mb-2">
@@ -54,9 +54,9 @@ export function Sidebar({ relatedStotras }: SidebarProps) {
       {/* Related Stotras */}
       {relatedStotras && relatedStotras.length > 0 && (
         <div className="bg-white rounded-xl border border-border-light p-5">
-          <h3 className="font-serif text-sm font-semibold text-brand uppercase tracking-wider mb-4">
+          <p className="font-serif text-sm font-semibold text-brand uppercase tracking-wider mb-4">
             Related Stotras
-          </h3>
+          </p>
           <ul className="space-y-2">
             {relatedStotras.map((stotra) => (
               <li key={stotra.slug}>

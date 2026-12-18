@@ -138,7 +138,7 @@ export function SearchPageContent({
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" aria-busy={loading}>
             {results.map((s) => (
-              <StotraCard key={s.slug} stotra={s} />
+              <StotraCard key={s.slug} stotra={s} level={2} />
             ))}
           </div>
           {results.length < total && (

@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* 2027 palette: colour only. Delete this line to restore the previous colours. */
+@import "./palette-2027.css";
 
 @theme {
   /* ── Brand Colors ── */
@@ -204,7 +206,7 @@ body {
 
 /* ── Glassmorphism ── */
 .glass {
-  background: rgba(255, 251, 245, 0.82);
+  background: rgba(var(--vc-glass, 255, 251, 245), 0.82);
   backdrop-filter: blur(12px) saturate(180%);
   -webkit-backdrop-filter: blur(12px) saturate(180%);
 }
@@ -226,6 +228,34 @@ body {
 
 /* ── Selection ── */
 ::selection {
-  background-color: rgba(218, 165, 32, 0.2);
+  background-color: rgba(var(--vc-accent-rgb, 218, 165, 32), 0.2);
   color: var(--color-brand-dark);
+}
+
+
+/* ── Motion and depth (structure only; colours come from the tokens) ── */
+@keyframes vc-reveal {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    main article, main section > a, main li > a {
+      animation: vc-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 30%;
+    }
+  }
+}
+:where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

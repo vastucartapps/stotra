@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Lora, Noto_Sans_Devanagari } from "next/font/google";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -27,6 +27,8 @@ export const metadata: Metadata = {
   description: "Explore a comprehensive collection of Hindu stotras, chalisa, and sacred hymns in Sanskrit and Hindi.",
   metadataBase: new URL(APP_URL),
 };
+
+export const viewport: Viewport = { themeColor: "#341d38" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

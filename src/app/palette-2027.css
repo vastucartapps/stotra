@@ -1,0 +1,126 @@
+/*
+ * VastuCart 2027 palette (stotra) — COLOUR ONLY.
+ * Deep Aubergine #341D38 · Aged Brass #C4A16A · Warm Ivory #F8F5EB · Dusty Rose Stone #E8DFE3 · Warm Charcoal #302832.
+ *
+ * Roll the colours back: delete the `@import "./palette-2027.css"` line in globals.css. Every colour resolves through the
+ * variables below, and the stylesheet keeps the previous values as fallbacks. Tag `pre-palette-2027` marks the old state too.
+ *
+ * Token names are unchanged, so no component had to be edited to take the new colours:
+ *   brand = Deep Aubergine      gold / saffron = Aged Brass (gold-dark and saffron-dark are the text-safe deep brass)
+ *   orange = deep brass (links and accents on light)   cream = Warm Ivory ramp   text = Warm Charcoal ramp   border = rose stone
+ * Contrast is enforced by src/lib/palette.test.ts (text >= 4.5:1; every deity badge colour carries white text at >= 4.5:1).
+ */
+:root {
+  /* Brand */
+  --color-brand: #341d38;
+  --color-brand-light: #4a2a4f;
+  --color-brand-dark: #26142a;
+  --color-brand-muted: #3f2444;
+
+  /* Accents: bright brass for dark surfaces and decoration, deep brass for text on light */
+  --color-gold: #c4a16a;
+  --color-gold-light: #e2cba3;
+  --color-gold-dark: #7d5f26;
+  --color-saffron: #d0b07a;
+  --color-saffron-light: #e8d7b3;
+  --color-saffron-dark: #6a4f1f;
+  --color-orange: #7d5f26;
+  --color-orange-light: #a8853f;
+
+  /* Backgrounds */
+  --color-cream: #f8f5eb;
+  --color-cream-mid: #f3eee3;
+  --color-cream-dark: #ece4e6;
+  --color-cream-deep: #e8dfe3;
+
+  /* Text */
+  --color-text: #302832;
+  --color-text-light: #4d4350;
+  --color-text-muted: #5f5362;
+  --color-text-on-dark: #f8f5eb;
+
+  /* Borders */
+  --color-border: #d9ced3;
+  --color-border-light: #e8dfe3;
+
+  /* Shadows in aubergine and brass */
+  --shadow-card: 0 4px 24px rgba(52, 29, 56, 0.08);
+  --shadow-card-hover: 0 8px 40px rgba(52, 29, 56, 0.14);
+  --shadow-elevated: 0 12px 48px rgba(52, 29, 56, 0.12);
+  --shadow-glow-gold: 0 0 24px rgba(196, 161, 106, 0.28);
+  --shadow-glow-saffron: 0 0 24px rgba(208, 176, 122, 0.28);
+
+  /* Non-utility colours read by globals.css */
+  --vc-glass: 248, 245, 235;
+  --vc-accent-rgb: 196, 161, 106;
+  --color-green-100: #e6dbe9;
+  --color-green-200: #d2c0d7;
+  --color-green-50: #f3eef4;
+  --color-green-500: #9a7fa3;
+  --color-green-600: #70487a;
+  --color-green-700: #5d3a63;
+  --color-red-100: #fbe3e3;
+  --color-red-200: #f5c2c2;
+  --color-red-50: #fdf2f2;
+  --color-red-500: #c0392b;
+  --color-red-600: #a8261c;
+  --color-red-700: #8f1d17;
+  --color-red-800: #741812;
+  --color-amber-100: #f3ead8;
+  --color-amber-200: #e8d7b3;
+  --color-amber-50: #faf6ee;
+  --color-amber-500: #a8853f;
+  --color-amber-600: #7d5f26;
+  --color-amber-700: #6a4f1f;
+  --color-amber-800: #553f17;
+  --color-amber-900: #46330f;
+  --color-orange-100: #f5e1e6;
+  --color-orange-200: #ebc6cf;
+  --color-orange-50: #fbf1f3;
+  --color-orange-500: #b0566e;
+  --color-orange-600: #9a4560;
+  --color-orange-700: #7e3450;
+  --color-emerald-100: #ece2ee;
+  --color-emerald-200: #d9c7dd;
+  --color-emerald-300: #c3a9c9;
+  --color-emerald-400: #dcc28f;
+  --color-emerald-50: #f6f1f7;
+  --color-emerald-500: #66486d;
+  --color-emerald-600: #4a2a4f;
+  --color-emerald-700: #3f2444;
+  --color-emerald-800: #341d38;
+
+  /* Deity badge colours: white text sits on each, so every one clears 4.5:1; hue families are kept apart by lightness */
+  --deity-00695c: #66486d;
+  --deity-0277bd: #5a4a82;
+  --deity-1565c0: #4d3f7a;
+  --deity-1976d2: #6a5a94;
+  --deity-1a1a2e: #26142a;
+  --deity-1a6b5a: #5d3a63;
+  --deity-1b1b2f: #26142a;
+  --deity-1b5e20: #3f2444;
+  --deity-2b6b8a: #4a3a6a;
+  --deity-2e5a47: #4a2a4f;
+  --deity-2e7d32: #70487a;
+  --deity-3d3d3d: #433943;
+  --deity-3e2723: #46330f;
+  --deity-4a148c: #4a2a4f;
+  --deity-5d3a7a: #5d3a63;
+  --deity-5d4037: #553f17;
+  --deity-78909c: #6f6577;
+  --deity-7b6b4a: #6a4f1f;
+  --deity-8b4513: #6a4f1f;
+  --deity-ad1457: #9a4560;
+  --deity-b22222: #8f1d17;
+  --deity-b8860b: #7d5f26;
+  --deity-bf360c: #8a3a2a;
+  --deity-c2185b: #a8506a;
+  --deity-c85103: #7d5f26;
+  --deity-d4851f: #8a6a2f;
+  --deity-d84315: #a8261c;
+  --deity-e53935: #a8261c;
+  --deity-e65100: #7d5f26;
+  --deity-e8751f: #8a6a2f;
+  --deity-f57f17: #8a6a2f;
+  --deity-ffb300: #8a6a2f;
+}

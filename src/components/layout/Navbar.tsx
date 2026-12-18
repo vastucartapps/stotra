@@ -44,7 +44,7 @@ export function Navbar() {
               <span className="text-white/60 mr-1">Explore:</span>
               {ECOSYSTEM_NAV.map((link, i) => (
                 <span key={link.label} className="flex items-center">
-                  {i > 0 && <span className="text-white/30 mx-1">|</span>}
+                  {i > 0 && <span className="text-white/50 mx-1">|</span>}
                   <a
                     href={link.href}
                     target="_blank"

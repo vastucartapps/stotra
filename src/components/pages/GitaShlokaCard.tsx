@@ -64,11 +64,11 @@ export function GitaShlokaCard({
           <div className="bg-white p-6 md:p-8 lg:p-10">
             {/* ── Row 1: Label */}
             <div className="flex items-center gap-3 mb-8">
-              <div className="w-10 h-10 rounded-xl flex items-center justify-center" style={{ background: 'linear-gradient(135deg, #013f47, #01303a)' }}>
-                <span className="text-lg font-serif" style={{ color: '#DAA520' }}>&#x0950;</span>
+              <div className="w-10 h-10 rounded-xl flex items-center justify-center" style={{ background: 'linear-gradient(135deg, var(--color-brand), var(--color-brand-dark))' }}>
+                <span className="text-lg font-serif" style={{ color: 'var(--color-gold)' }}>&#x0950;</span>
               </div>
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.15em]" style={{ color: '#DAA520' }}>
+                <p className="text-xs font-bold uppercase tracking-[0.15em]" style={{ color: 'var(--color-gold-dark)' }}>
                   Gita Shloka of the Day
                 </p>
                 <p className="text-[10px] text-text-muted mt-0.5">
@@ -78,9 +78,9 @@ export function GitaShlokaCard({
             </div>
 
             {/* ── Row 2: Shloka card (full width, centered — the hero of this section) */}
-            <div className="relative rounded-xl overflow-hidden mb-8" style={{ background: 'linear-gradient(135deg, #013f47, #01303a)' }}>
+            <div className="relative rounded-xl overflow-hidden mb-8" style={{ background: 'linear-gradient(135deg, var(--color-brand), var(--color-brand-dark))' }}>
               <div className="absolute inset-0 opacity-[0.06]">
-                <div className="absolute inset-0" style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 0L40 20L20 40L0 20Z' fill='none' stroke='%23DAA520' stroke-width='0.4'/%3E%3C/svg%3E")`, backgroundSize: "40px 40px" }} />
+                <div className="absolute inset-0" style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 0L40 20L20 40L0 20Z' fill='none' stroke='%23c4a16a' stroke-width='0.4'/%3E%3C/svg%3E")`, backgroundSize: "40px 40px" }} />
               </div>
               <div className="relative px-6 py-8 md:px-12 md:py-10 text-center">
                 <div className="devanagari text-xl md:text-2xl lg:text-[1.7rem] leading-[2.4] text-white/90 max-w-3xl mx-auto">
@@ -90,10 +90,10 @@ export function GitaShlokaCard({
                 </div>
                 <div className="mt-5 flex items-center justify-center gap-3">
                   <div className="w-12 h-px bg-gradient-to-r from-transparent to-gold/40" />
-                  <span className="text-gold/50 text-xs">&#x0965;</span>
+                  <span className="text-gold/80 text-xs">&#x0965;</span>
                   <div className="w-12 h-px bg-gradient-to-l from-transparent to-gold/40" />
                 </div>
-                <p className="text-white/40 text-xs mt-3 italic">
+                <p className="text-white/70 text-xs mt-3 italic">
                   {transliteration.split("\n").join(" ")}
                 </p>
               </div>
@@ -119,7 +119,7 @@ export function GitaShlokaCard({
 
               {/* Commentary */}
               <div className="bg-gold/5 rounded-xl border border-gold/15 p-5">
-                <p className="text-xs font-semibold uppercase tracking-wider mb-2.5" style={{ color: '#DAA520' }}>Commentary</p>
+                <p className="text-xs font-semibold uppercase tracking-wider mb-2.5" style={{ color: 'var(--color-gold-dark)' }}>Commentary</p>
                 <p className="text-sm text-text-light leading-relaxed">
                   {commentary || `This verse from Chapter ${chapterNumber} (${chapterTitle}) illuminates a key teaching of Lord Krishna in the Bhagavad Gita.`}
                 </p>
@@ -197,7 +197,7 @@ export function GitaShlokaCard({
                     >
                       {copied ? (
                         <>
-                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-green-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
                           <span className="text-green-600">Copied!</span>
                         </>
                       ) : (

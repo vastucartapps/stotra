@@ -33,7 +33,7 @@ export function DayCardLink({ dayId, href, children }: Props) {
       suppressHydrationWarning
     >
       {isToday && (
-        <span className="text-xs font-semibold text-gold uppercase tracking-wider mb-2 block">
+        <span className="text-xs font-semibold text-gold-dark uppercase tracking-wider mb-2 block">
           &#9733; Today
         </span>
       )}

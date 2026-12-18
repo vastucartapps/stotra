@@ -230,7 +230,7 @@ export function StotraContent({ stotra, deity, companionStotras }: StotraContent
             className="w-full flex items-center justify-between bg-cream-mid rounded-xl px-5 py-4 border border-gold/20 hover:border-gold/40 transition-colors duration-200"
           >
             <div className="flex items-center gap-3">
-              <span className="w-8 h-8 rounded-lg bg-gold/10 flex items-center justify-center text-gold font-serif font-bold text-sm">
+              <span className="w-8 h-8 rounded-lg bg-gold/10 flex items-center justify-center text-gold-dark font-serif font-bold text-sm">
                 V
               </span>
               <span className="font-serif font-semibold text-brand text-sm">
@@ -406,7 +406,7 @@ export function StotraContent({ stotra, deity, companionStotras }: StotraContent
             <ul className="space-y-2">
               {stotra.benefits.map((benefit, i) => (
                 <li key={i} className="flex items-start gap-2.5 text-sm text-text-light">
-                  <span className="text-gold mt-0.5 text-xs">&#9733;</span>
+                  <span className="text-gold-dark mt-0.5 text-xs">&#9733;</span>
                   <span>{benefit}</span>
                 </li>
               ))}

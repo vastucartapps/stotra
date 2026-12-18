@@ -26,7 +26,7 @@ export default async function OGImage({
   if (!result) {
     return new ImageResponse(
       (
-        <div style={{ display: "flex", width: "100%", height: "100%", background: "#013f47", alignItems: "center", justifyContent: "center" }}>
+        <div style={{ display: "flex", width: "100%", height: "100%", background: "#341d38", alignItems: "center", justifyContent: "center" }}>
           <p style={{ color: "white", fontSize: 40 }}>Bhagavad Gita</p>
         </div>
       ),
@@ -49,7 +49,7 @@ export default async function OGImage({
           flexDirection: "column",
           width: "100%",
           height: "100%",
-          background: "linear-gradient(135deg, #013f47 0%, #01303a 60%, #012a30 100%)",
+          background: "linear-gradient(135deg, #341d38 0%, #26142a 60%, #1a0d1d 100%)",
           padding: "0",
           fontFamily: "sans-serif",
           position: "relative",
@@ -65,24 +65,24 @@ export default async function OGImage({
             right: 0,
             bottom: 0,
             opacity: 0.04,
-            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='%23DAA520' stroke-width='0.6'/%3E%3C/svg%3E")`,
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='%23c4a16a' stroke-width='0.6'/%3E%3C/svg%3E")`,
             backgroundSize: "60px 60px",
           }}
         />
 
         {/* Top gold bar */}
-        <div style={{ display: "flex", width: "100%", height: "6px", background: "linear-gradient(90deg, #013f47, #DAA520, #FF9933, #DAA520, #013f47)" }} />
+        <div style={{ display: "flex", width: "100%", height: "6px", background: "linear-gradient(90deg, #341d38, #c4a16a, #d0b07a, #c4a16a, #341d38)" }} />
 
         {/* Content */}
         <div style={{ display: "flex", flexDirection: "column", flex: 1, padding: "48px 60px 40px 60px", position: "relative" }}>
 
           {/* Header: Om + label */}
           <div style={{ display: "flex", alignItems: "center", gap: "16px", marginBottom: "36px" }}>
-            <div style={{ display: "flex", width: "44px", height: "44px", borderRadius: "12px", background: "rgba(218,165,32,0.15)", border: "1px solid rgba(218,165,32,0.3)", alignItems: "center", justifyContent: "center" }}>
-              <span style={{ color: "#DAA520", fontSize: "24px" }}>&#x0950;</span>
+            <div style={{ display: "flex", width: "44px", height: "44px", borderRadius: "12px", background: "rgba(196,161,106,0.15)", border: "1px solid rgba(196,161,106,0.3)", alignItems: "center", justifyContent: "center" }}>
+              <span style={{ color: "#c4a16a", fontSize: "24px" }}>&#x0950;</span>
             </div>
             <div style={{ display: "flex", flexDirection: "column" }}>
-              <span style={{ color: "#DAA520", fontSize: "13px", fontWeight: 700, letterSpacing: "0.15em", textTransform: "uppercase" as const }}>
+              <span style={{ color: "#c4a16a", fontSize: "13px", fontWeight: 700, letterSpacing: "0.15em", textTransform: "uppercase" as const }}>
                 Bhagavad Gita {chapter.chapterNumber}.{verse.verseNumber}
               </span>
               <span style={{ color: "rgba(255,255,255,0.4)", fontSize: "12px", marginTop: "2px" }}>
@@ -105,9 +105,9 @@ export default async function OGImage({
 
           {/* Gold divider */}
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: "12px", marginBottom: "24px" }}>
-            <div style={{ width: "50px", height: "1px", background: "linear-gradient(90deg, transparent, rgba(218,165,32,0.5))" }} />
-            <span style={{ color: "rgba(218,165,32,0.4)", fontSize: "14px" }}>&#x0965;</span>
-            <div style={{ width: "50px", height: "1px", background: "linear-gradient(90deg, rgba(218,165,32,0.5), transparent)" }} />
+            <div style={{ width: "50px", height: "1px", background: "linear-gradient(90deg, transparent, rgba(196,161,106,0.5))" }} />
+            <span style={{ color: "rgba(196,161,106,0.4)", fontSize: "14px" }}>&#x0965;</span>
+            <div style={{ width: "50px", height: "1px", background: "linear-gradient(90deg, rgba(196,161,106,0.5), transparent)" }} />
           </div>
 
           {/* English translation */}
@@ -131,7 +131,7 @@ export default async function OGImage({
         </div>
 
         {/* Bottom gold bar */}
-        <div style={{ display: "flex", width: "100%", height: "4px", background: "linear-gradient(90deg, #013f47, #DAA520, #FF9933, #DAA520, #013f47)" }} />
+        <div style={{ display: "flex", width: "100%", height: "4px", background: "linear-gradient(90deg, #341d38, #c4a16a, #d0b07a, #c4a16a, #341d38)" }} />
       </div>
     ),
     {

@@ -67,7 +67,7 @@ export default function TodayPage() {
       <div className="text-center mb-12">
         <TodayDayBadge
           days={byDay.days}
-          className="text-saffron text-sm font-semibold uppercase tracking-[0.15em] mb-3 block"
+          className="text-saffron-dark text-sm font-semibold uppercase tracking-[0.15em] mb-3 block"
         />
         <h1 className="font-serif text-4xl font-bold text-brand mb-3">Today&apos;s Stotras</h1>
         <p className="text-text-light max-w-lg mx-auto mb-4">

@@ -152,7 +152,7 @@ export default async function DayPage({
           <>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
               {featured.map((stotra) => (
-                <StotraCard key={stotra.slug} stotra={stotra} />
+                <StotraCard key={stotra.slug} stotra={stotra} level={2} />
               ))}
             </div>
             {rest.length > 0 && (
