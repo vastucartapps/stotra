@@ -1,14 +1,14 @@
 /** Resolved 2027 deity colours, for output with no stylesheet (the PDF route). Kept equal to palette-2027.css by palette.test.ts. */
 export const DEITY_2027: Record<string, string> = {
   "00695c": "#66486d",
-  "0277bd": "#5a4a82",
-  "1565c0": "#4d3f7a",
-  "1976d2": "#6a5a94",
+  "0277bd": "#7a3d6e",
+  "1565c0": "#6b3a73",
+  "1976d2": "#8a4a80",
   "1a1a2e": "#26142a",
   "1a6b5a": "#5d3a63",
   "1b1b2f": "#26142a",
   "1b5e20": "#3f2444",
-  "2b6b8a": "#4a3a6a",
+  "2b6b8a": "#74406b",
   "2e5a47": "#4a2a4f",
   "2e7d32": "#70487a",
   "3d3d3d": "#433943",
