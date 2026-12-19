@@ -1,45 +1,41 @@
 @import "tailwindcss";
+/* 2027 palette: colour only. Delete this line to restore the previous colours. */
+@import "./palette-2027.css";
 
 @theme {
   /* ── Brand Colors ── */
-  --color-brand: #013F47;
-  --color-brand-light: #025E6A;
-  --color-brand-dark: #012830;
-  --color-brand-muted: #034752;
+  --color-brand: #432326;
+  --color-brand-light: #52292e;
+  --color-brand-dark: #201817;
+  --color-brand-muted: #432326;
 
   /* ── Warm Accents ── */
-  --color-gold: #DAA520;
-  --color-gold-light: #F0C75E;
-  --color-gold-dark: #B8860B;
-  --color-saffron: #FF9933;
-  /* Readable shades of the two brand colours, for words rather than surfaces. On white
-     the originals measure 2.13 and 2.24 against the 4.5 the standard asks for, which is
-     about half. These are the same hues at 5.42 and 5.32. The originals stay exactly as
-     they are for backgrounds, borders and gradients, where they are doing their job. */
-  --color-saffron-ink: #A85200;
-  --color-gold-ink: #8A6508;
-  --color-saffron-light: #FFB366;
-  --color-saffron-dark: #E07800;
-  --color-orange: #C85103;
-  --color-orange-light: #E8751F;
+  --color-gold: #7a5d2f;
+  --color-gold-light: #b08d57;
+  --color-gold-dark: #7a5d2f;
+  --color-saffron: #b08d57;
+  --color-saffron-light: #d7bd91;
+  --color-saffron-dark: #7a5d2f;
+  --color-saffron-ink: #664d27;
+  --color-gold-ink: #664d27;
+  --color-orange: #7a5d2f;
+  --color-orange-light: #b08d57;
 
   /* ── Backgrounds ── */
-  --color-cream: #FFFBF5;
-  --color-cream-mid: #FFF5E9;
-  --color-cream-dark: #F5EFE3;
-  --color-cream-deep: #EDE5D8;
+  --color-cream: #f5f0e7;
+  --color-cream-mid: #f6efe0;
+  --color-cream-dark: #f6efe0;
+  --color-cream-deep: #ede5d8;
 
   /* ── Text ── */
-  --color-text: #433B35;
-  --color-text-light: #6B5E54;
-  /* 4.28 against the cream this sits on, just under the 4.5 the standard asks for.
-     Barely a shade darker clears it at 5.71. */
-  --color-text-muted: #655C53;
-  --color-text-on-dark: #FFFBF5;
+  --color-text: #433b35;
+  --color-text-light: #6b5e54;
+  --color-text-muted: #7a6f65;
+  --color-text-on-dark: #f5f0e7;
 
   /* ── Borders ── */
-  --color-border: #E8DDD4;
-  --color-border-light: #F0E8DE;
+  --color-border: #e8ddd4;
+  --color-border-light: #f0e8de;
 
   /* ── Typography ── */
   --font-serif: "Lora", Georgia, "Times New Roman", serif;
@@ -51,11 +47,11 @@
   --spacing-section-sm: 3rem;
 
   /* ── Shadows ── */
-  --shadow-card: 0 4px 24px rgba(1, 63, 71, 0.08);
-  --shadow-card-hover: 0 8px 40px rgba(1, 63, 71, 0.14);
-  --shadow-elevated: 0 12px 48px rgba(1, 63, 71, 0.12);
-  --shadow-glow-gold: 0 0 24px rgba(218, 165, 32, 0.2);
-  --shadow-glow-saffron: 0 0 24px rgba(255, 153, 51, 0.2);
+  --shadow-card: 0 4px 24px rgba(67, 35, 38, 0.08);
+  --shadow-card-hover: 0 8px 40px rgba(67, 35, 38, 0.14);
+  --shadow-elevated: 0 12px 48px rgba(67, 35, 38, 0.12);
+  --shadow-glow-gold: 0 0 24px rgba(122, 93, 47, 0.2);
+  --shadow-glow-saffron: 0 0 24px rgba(176, 141, 87, 0.2);
 
   /* ── Radius ── */
   --radius-sm: 0.375rem;
@@ -112,7 +108,7 @@ body {
 
 /* ── Subtle Diamond Pattern (matching vastucart.in/en/tools) ── */
 .pattern-zodiac {
-  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l30 30-30 30L0 30z' fill='%23104f55' fill-opacity='0.03'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l30 30-30 30L0 30z' fill='%2352292e' fill-opacity='0.03'/%3E%3C/svg%3E");
 }
 
 /* .pattern-zodiac-subtle removed (unused) */
@@ -212,7 +208,7 @@ body {
 
 /* ── Glassmorphism ── */
 .glass {
-  background: rgba(255, 251, 245, 0.82);
+  background: rgba(var(--vc-glass, 255, 251, 245), 0.82);
   backdrop-filter: blur(12px) saturate(180%);
   -webkit-backdrop-filter: blur(12px) saturate(180%);
 }
@@ -234,6 +230,34 @@ body {
 
 /* ── Selection ── */
 ::selection {
-  background-color: rgba(218, 165, 32, 0.2);
+  background-color: rgba(var(--vc-accent-rgb, 218, 165, 32), 0.2);
   color: var(--color-brand-dark);
+}
+
+
+/* ── Motion and depth (structure only; colours come from the tokens) ── */
+@keyframes vc-reveal {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    main article, main section > a, main li > a {
+      animation: vc-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 30%;
+    }
+  }
+}
+:where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

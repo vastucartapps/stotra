@@ -29,7 +29,7 @@ export default async function AdminLoginPage({
     <div className="min-h-screen flex items-center justify-center bg-cream p-4">
       <div className="w-full max-w-sm">
         <div className="text-center mb-8">
-          <Image src="/VastuCartFav.png" alt="" width={48} height={48} className="mx-auto mb-4 rounded-xl" />
+          <Image src="/VastuCartFav-heritage.png" alt="" width={48} height={48} className="mx-auto mb-4 rounded-xl" />
           <h1 className="font-serif text-2xl font-bold text-brand">Admin Panel</h1>
           <p className="text-sm text-text-muted mt-1">Stotra by VastuCart</p>
         </div>

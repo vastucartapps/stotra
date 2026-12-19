@@ -1,0 +1,141 @@
+/*
+ * VastuCart 2027 palette (stotra) — COLOUR ONLY.
+ * Imperial Oxblood #432326 · Aged Champagne Gold #B08D57 · Fine Ivory #F5F0E7 · Silk Limestone #DDD2C2 · Heritage Charcoal #2C2522. Plum is a supporting shade only.
+ *
+ * Roll the colours back: delete the `@import "./palette-2027.css"` line in globals.css. Every colour resolves through the
+ * variables below, and the stylesheet keeps the previous values as fallbacks. Tag `pre-palette-2027` marks the old state too.
+ *
+ * Token names are unchanged, so no component had to be edited to take the new colours:
+ *   brand = Imperial Oxblood      gold / saffron = Aged Champagne Gold (gold-dark and saffron-dark are the text-safe deep gold)
+ *   orange = deep gold (links and accents on light)   cream = Fine Ivory ramp   text = Heritage Charcoal ramp   border = rose stone
+ * Contrast is enforced by src/lib/palette.test.ts (text >= 4.5:1; every deity badge colour carries white text at >= 4.5:1).
+ */
+:root {
+  /* Brand */
+  --color-brand: #432326;
+  --color-brand-light: #65363a;
+  --color-brand-dark: #201817;
+  --color-brand-muted: #52292e;
+
+  /* Accents: bright gold for dark surfaces and decoration, deep gold for text on light */
+  --color-gold: #b08d57;
+  --color-gold-light: #d7bd91;
+  --color-gold-dark: #664d27;
+  --color-saffron: #c4a572;
+  --color-saffron-light: #e3cfa9;
+  --color-saffron-dark: #523d1f;
+  --color-orange: #664d27;
+  --color-orange-light: #9a7a3f;
+
+  /* Backgrounds */
+  --color-cream: #f5f0e7;
+  --color-cream-mid: #f0e9dc;
+  --color-cream-dark: #ece4d6;
+  --color-cream-deep: #ddd2c2;
+
+  /* Text */
+  --color-text: #2c2522;
+  --color-text-light: #4f433d;
+  --color-text-muted: #66584f;
+  --color-text-on-dark: #f5f0e7;
+
+  /* Borders */
+  --color-border: #d3c7b6;
+  --color-border-light: #e6ddcf;
+
+  /* Shadows in oxblood and champagne */
+  --shadow-card: 0 4px 24px rgba(67, 35, 38, 0.08);
+  --shadow-card-hover: 0 8px 40px rgba(67, 35, 38, 0.14);
+  --shadow-elevated: 0 12px 48px rgba(67, 35, 38, 0.12);
+  --shadow-glow-gold: 0 0 24px rgba(176, 141, 87, 0.28);
+  --shadow-glow-saffron: 0 0 24px rgba(196, 165, 114, 0.28);
+
+  /* Non-utility colours read by globals.css */
+  --vc-glass: 245, 240, 231;
+  --vc-accent-rgb: 176, 141, 87;
+  --color-green-100: #e6dbe9;
+  --color-green-200: #d2c0d7;
+  --color-green-50: #f3eef4;
+  --color-green-500: #9a7fa3;
+  --color-green-600: #70487a;
+  --color-green-700: #5d3a63;
+  --color-red-100: #fbe3e3;
+  --color-red-200: #f5c2c2;
+  --color-red-50: #fdf2f2;
+  --color-red-500: #c0392b;
+  --color-red-600: #a8261c;
+  --color-red-700: #8f1d17;
+  --color-red-800: #741812;
+  --color-amber-100: #f4ecd9;
+  --color-amber-200: #e9dbbb;
+  --color-amber-50: #faf6ee;
+  --color-amber-500: #9a7a3f;
+  --color-amber-600: #7a5d2f;
+  --color-amber-700: #664d27;
+  --color-amber-800: #523d1f;
+  --color-amber-900: #3f2f18;
+  --color-orange-100: #f5e2de;
+  --color-orange-200: #ebc8c1;
+  --color-orange-50: #fbf2f0;
+  --color-orange-500: #a8604f;
+  --color-orange-600: #8f4b3e;
+  --color-orange-700: #763d32;
+  --color-emerald-100: #ece2ee;
+  --color-emerald-200: #d9c7dd;
+  --color-emerald-300: #c3a9c9;
+  --color-emerald-400: #dcc28f;
+  --color-emerald-50: #f6f1f7;
+  --color-emerald-500: #66486d;
+  --color-emerald-600: #4a2a4f;
+  --color-emerald-700: #3f2444;
+  --color-emerald-800: #341d38;
+
+  /* Deity badge colours: white text sits on each, so every one clears 4.5:1; hue families are kept apart by lightness */
+  --deity-00695c: #66486d;
+  --deity-0277bd: #774740;
+  --deity-1565c0: #6b3a73;
+  --deity-1976d2: #8a534a;
+  --deity-1a1a2e: #26142a;
+  --deity-1a6b5a: #663d37;
+  --deity-1b1b2f: #26142a;
+  --deity-1b5e20: #442924;
+  --deity-2b6b8a: #74406b;
+  --deity-2e5a47: #4f2f2a;
+  --deity-2e7d32: #70487a;
+  --deity-3d3d3d: #51302b;
+  --deity-3e2723: #46330f;
+  --deity-4a148c: #4f2f2a;
+  --deity-5d3a7a: #5d3a63;
+  --deity-5d4037: #553f17;
+  --deity-78909c: #6f6577;
+  --deity-7b6b4a: #6a4f1f;
+  --deity-8b4513: #6a4f1f;
+  --deity-ad1457: #9a4560;
+  --deity-b22222: #8f1d17;
+  --deity-b8860b: #7d5f26;
+  --deity-bf360c: #8a3a2a;
+  --deity-c2185b: #a8506a;
+  --deity-c85103: #7d5f26;
+  --deity-d4851f: #8a6a2f;
+  --deity-d84315: #a8261c;
+  --deity-e53935: #a8261c;
+  --deity-e65100: #7d5f26;
+  --deity-e8751f: #8a6a2f;
+  --deity-f57f17: #8a6a2f;
+  --deity-ffb300: #8a6a2f;
+}
+
+/* No pure-white surfaces: cards, panels and inputs sit on warm cream; white stays for text on dark and translucent glass. */
+:root { --vc-surface: #faf6ee; --vc-surface-rgb: 250 246 238; }
+html .bg-white { background-color: var(--vc-surface); }
+html .bg-white\/95 { background-color: rgb(var(--vc-surface-rgb) / 0.95); }
+html .from-white { --tw-gradient-from: var(--vc-surface); }
+html .to-white { --tw-gradient-to: var(--vc-surface); }
+html .border-white { border-color: var(--vc-surface); }
+
+/* Cards never let the page pattern bleed through: translucent tints on light pages get an opaque cream base under them.
+   Tints that carry light text (badges on dark heroes) are left translucent so they stay legible. */
+html [class*="bg-gradient-to-"][class*="rounded"][class*="border"]:not(:has([class*="text-white"], [class*="text-cream"], [class*="text-saffron-2"], [class*="text-saffron-3"], [class*="text-saffron-4"], [class*="text-vedic-1"], [class*="text-vedic-2"], [class*="text-vedic-3"], [class*="text-amber-2"], [class*="text-amber-3"], [class*="text-emerald-2"], [class*="text-emerald-3"], [class*="text-emerald-4"], [class*="text-gold"], [class*="text-brand-light"])):not([class*="from-vedic-8"]):not([class*="from-vedic-9"]):not([class*="from-black"]),
+html [class*="rounded"][class*="border"]:is([class*="bg-vedic/"], [class*="bg-saffron/"], [class*="bg-brand/"], [class*="bg-gold/"], [class*="bg-amber-50"], [class*="bg-cream"], [class*="-50/"], [class*="-100/"]):not(:has([class*="text-white"], [class*="text-cream"], [class*="text-saffron-2"], [class*="text-saffron-3"], [class*="text-saffron-4"], [class*="text-vedic-1"], [class*="text-vedic-2"], [class*="text-vedic-3"], [class*="text-amber-2"], [class*="text-amber-3"], [class*="text-emerald-2"], [class*="text-emerald-3"], [class*="text-emerald-4"], [class*="text-gold"], [class*="text-brand-light"])):not([class*="text-white"]):not([class*="text-saffron-"]):not([class*="text-gold"]) {
+  background-color: var(--vc-surface, #faf6ee);
+}

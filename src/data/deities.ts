@@ -9,7 +9,7 @@ export const DEITIES: Deity[] = [
     description:
       "Lord of beginnings and remover of obstacles. Worshipped first before any auspicious activity.",
     iconName: "Sparkles",
-    color: "#E8751F",
+    color: "var(--deity-e8751f, #8a6a2f)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Ganesha",
     wikidataUrl: "https://www.wikidata.org/wiki/Q41428",
     essayHeadings: ["Cosmic Role and Identity","Principal Scriptures","Iconography","Lord of Beginnings and Obstacles","Auspicious Days and Observances","Stotra Tradition"],
@@ -23,7 +23,7 @@ export const DEITIES: Deity[] = [
     description:
       "The destroyer and transformer in the Hindu trinity. Lord of meditation and cosmic dance.",
     iconName: "Mountain",
-    color: "#1A6B5A",
+    color: "var(--deity-1a6b5a, #663d37)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Shiva",
     wikidataUrl: "https://www.wikidata.org/wiki/Q11378",
     essayHeadings: ["The Ascetic Who Holds the Cosmos","Where the Scriptures Speak of Him","Reading His Iconography","The Five Acts and the Many Forms","Mondays, Shivaratri, and the Month of Shravan","The Living Stotra Tradition"],
@@ -37,7 +37,7 @@ export const DEITIES: Deity[] = [
     description:
       "The preserver and protector of the universe. Worshipped in many avatars including Rama and Krishna.",
     iconName: "Shield",
-    color: "#2B6B8A",
+    color: "var(--deity-2b6b8a, #74406b)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Vishnu",
     wikidataUrl: "https://www.wikidata.org/wiki/Q9598",
     essayHeadings: [
@@ -65,7 +65,7 @@ export const DEITIES: Deity[] = [
     description:
       "The mighty devotee of Lord Rama. Symbol of strength, courage, and unwavering devotion.",
     iconName: "Flame",
-    color: "#C85103",
+    color: "var(--deity-c85103, #7d5f26)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Hanuman",
     wikidataUrl: "https://www.wikidata.org/wiki/Q207177",
     essayHeadings: ["Cosmic Role and Identity","Principal Scriptures","Iconography","Devotion and the Rama Bond","Auspicious Days and Observances","Stotra Tradition"],
@@ -79,7 +79,7 @@ export const DEITIES: Deity[] = [
     description:
       "Goddess of wealth, fortune, and prosperity. Consort of Lord Vishnu.",
     iconName: "Crown",
-    color: "#B8860B",
+    color: "var(--deity-b8860b, #7d5f26)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Lakshmi",
     wikidataUrl: "https://www.wikidata.org/wiki/Q188685",
     essayHeadings: ["Rising from the Churned Ocean","Her Vedic and Puranic Sources","Lotus, Gold, and the Four Hands","The Eight Lakshmis and Her Consort","Diwali, Fridays, and the Harvest Months","Hymns That Invite Her In"],
@@ -93,7 +93,7 @@ export const DEITIES: Deity[] = [
     description:
       "The invincible goddess and fierce protector. Worshipped during Navratri for courage and victory.",
     iconName: "Swords",
-    color: "#B22222",
+    color: "var(--deity-b22222, #8f1d17)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Durga",
     wikidataUrl: "https://www.wikidata.org/wiki/Q181018",
     essayHeadings: ["Cosmic Role and Identity","Principal Scriptures","Iconography","The Slayer of Mahishasura","Auspicious Days and Observances","Stotra Tradition"],
@@ -107,7 +107,7 @@ export const DEITIES: Deity[] = [
     description:
       "The eighth avatar of Vishnu. Divine teacher of the Bhagavad Gita and embodiment of love.",
     iconName: "Music",
-    color: "#2E5A47",
+    color: "var(--deity-2e5a47, #4f2f2a)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Krishna",
     wikidataUrl: "https://www.wikidata.org/wiki/Q9441",
     essayHeadings: ["Cosmic Role and Identity","Principal Scriptures","Iconography","From Vrindavan to Kurukshetra","Auspicious Days and Observances","Stotra Tradition"],
@@ -121,7 +121,7 @@ export const DEITIES: Deity[] = [
     description:
       "The seventh avatar of Vishnu. The ideal king and embodiment of dharma and righteousness.",
     iconName: "Target",
-    color: "#1B5E20",
+    color: "var(--deity-1b5e20, #442924)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Rama",
     wikidataUrl: "https://www.wikidata.org/wiki/Q9550",
     essayHeadings: ["The Prince of Ayodhya","Valmiki and the Tellings After Him","Bow, Blue Form, and the Faithful Few","The Arc of the Ramayana","Rama Navami and the Days of His Story","Stotras of the Name"],
@@ -135,7 +135,7 @@ export const DEITIES: Deity[] = [
     description:
       "Goddess of knowledge, music, arts, and learning. Worshipped by students and scholars.",
     iconName: "BookOpen",
-    color: "#7B6B4A",
+    color: "var(--deity-7b6b4a, #6a4f1f)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Saraswati",
     wikidataUrl: "https://www.wikidata.org/wiki/Q177856",
     essayHeadings: ["Goddess of the Word","From the Vedic River to the Puranas","The Veena, the White Swan, the Book","Speech, Knowledge, and Her Companions","Vasant Panchami and the Days of Learning","Verses for the Tongue"],
@@ -149,7 +149,7 @@ export const DEITIES: Deity[] = [
     description:
       "The Sun God and source of all energy. Worshipped for health, vitality, and success.",
     iconName: "Sun",
-    color: "#D4851F",
+    color: "var(--deity-d4851f, #8a6a2f)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Surya",
     wikidataUrl: "https://www.wikidata.org/wiki/Q430567",
     essayHeadings: ["The Sun Who Steadied Rama at Dawn","From the Surya Suktam to the Aditya Hridayam","Seven Horses and the Wheel of the Year","Aditya, Savitr, and the Twelve Suns","Ratha Saptami and the Days of the Sun","The Hymns Recited at Sunrise"],
@@ -163,7 +163,7 @@ export const DEITIES: Deity[] = [
     description:
       "The deity of justice and karma. Worshipped on Saturdays for relief from planetary afflictions.",
     iconName: "Scale",
-    color: "#3D3D3D",
+    color: "var(--deity-3d3d3d, #51302b)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Shani",
     wikidataUrl: "https://www.wikidata.org/wiki/Q1068428",
     essayHeadings: ["The Slow Judge of the Heavens","Birth and Scriptural Sources","How Shani Is Pictured","Saturn's Cycles and the Sade Sati","Saturdays, Oil, and Offerings","Stotras Recited for Shani"],
@@ -177,7 +177,7 @@ export const DEITIES: Deity[] = [
     description:
       "The nine celestial bodies in Hindu astrology. Worshipped for planetary harmony and peace.",
     iconName: "Orbit",
-    color: "#5D3A7A",
+    color: "var(--deity-5d3a7a, #5d3a63)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Navagraha",
     wikidataUrl: "https://www.wikidata.org/wiki/Q1396330",
     essayHeadings: ["Nine Lights That Govern the Chart","Each Graha and Its Domain","Roots in the Vedic Sky","Parashara and the Science of Reading Them","Shrines Where the Nine Stand Together","Stotras Recited for the Grahas"],
@@ -191,7 +191,7 @@ export const DEITIES: Deity[] = [
     description:
       "The combined incarnation of Brahma, Vishnu, and Shiva. Revered as the supreme guru.",
     iconName: "Users",
-    color: "#5D4037",
+    color: "var(--deity-5d4037, #553f17)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Dattatreya",
     wikidataUrl: "https://www.wikidata.org/wiki/Q852311",
     essayHeadings: ["The Three-Faced Avadhuta","Puranic Roots and the Datta Lineage","The Form with Six Arms and Four Dogs","Twenty-Four Gurus of Nature","Thursday Worship and the Audumbara Tree","Recitations of the Datta Tradition"],
@@ -205,7 +205,7 @@ export const DEITIES: Deity[] = [
     description:
       "The god of war and son of Shiva. Commander of the divine armies and bestower of courage.",
     iconName: "Sword",
-    color: "#BF360C",
+    color: "var(--deity-bf360c, #8a3a2a)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Kartikeya",
     wikidataUrl: "https://www.wikidata.org/wiki/Q207174",
     essayHeadings: ["The God Who Was Born to Slay Taraka","Skanda Purana and the Tamil Voice","The Spear, the Peacock, the Six Faces","Murugan, Subrahmanya, and the Six Abodes","Skanda Shashti and the Days of His Worship","Hymns to the Lord of the Vel"],
@@ -220,7 +220,7 @@ export const DEITIES: Deity[] = [
     description:
       "The fierce goddess of time, destruction of evil, and liberation. Most powerful form of Shakti and the first of the Dasha Mahavidyas.",
     iconName: "Flame",
-    color: "#1A1A2E",
+    color: "var(--deity-1a1a2e, #26142a)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Kali",
     wikidataUrl: "https://www.wikidata.org/wiki/Q177190",
     essayHeadings: ["Born from Durga's Brow on the Battlefield","Where the Scriptures Speak of Her","Reading Her Fearsome Form","From Dakshina Kali to Mahakali","Sacred Nights and Days of Worship","The Stotra Tradition Around Kali"],
@@ -234,7 +234,7 @@ export const DEITIES: Deity[] = [
     description:
       "The man-lion avatar of Lord Vishnu. Fierce protector of devotees who destroyed the demon Hiranyakashipu.",
     iconName: "Shield",
-    color: "#8B4513",
+    color: "var(--deity-8b4513, #6a4f1f)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Narasimha",
     wikidataUrl: "https://www.wikidata.org/wiki/Q202062",
     essayHeadings: ["Bursting from the Pillar at Twilight","The Bhagavata's Account of Prahlada","Man Above, Lion Below","Ugra, Yoga, and Lakshmi Narasimha","Narasimha Jayanti and His Sacred Days","The Kavacha and Karavalamba Hymns"],
@@ -248,7 +248,7 @@ export const DEITIES: Deity[] = [
     description:
       "The supreme goddess of love and devotion. Eternal consort of Lord Krishna and embodiment of Bhakti.",
     iconName: "Heart",
-    color: "#C2185B",
+    color: "var(--deity-c2185b, #a8506a)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Radha",
     wikidataUrl: "https://www.wikidata.org/wiki/Q319551",
     essayHeadings: ["The Soul of Vrindavan","Where the Scriptures Sing Her","Her Image and the Color of Love","Radha as the Power of Krishna","Festivals of the Divine Couple","Hymns Sung to Radha"],
@@ -262,7 +262,7 @@ export const DEITIES: Deity[] = [
     description:
       "The gentle goddess of fertility, love, and devotion. Consort of Lord Shiva and mother of Ganesha and Kartikeya.",
     iconName: "Flower2",
-    color: "#AD1457",
+    color: "var(--deity-ad1457, #9a4560)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Parvati",
     wikidataUrl: "https://www.wikidata.org/wiki/Q190697",
     essayHeadings: ["The Daughter of the Mountain Who Won Shiva","The Shiva Purana and Her Many Texts","Reading the Mother's Gentle Form","Sati, Gauri, Annapurna, and Durga","Teej, Gauri Puja, and Her Sacred Days","Stotras to the Mountain-Born Goddess"],
@@ -276,7 +276,7 @@ export const DEITIES: Deity[] = [
     description:
       "The ideal woman and incarnation of Goddess Lakshmi. Consort of Lord Rama and embodiment of virtue and sacrifice.",
     iconName: "Leaf",
-    color: "#2E7D32",
+    color: "var(--deity-2e7d32, #70487a)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Sita",
     wikidataUrl: "https://www.wikidata.org/wiki/Q203324",
     essayHeadings: ["The Daughter of the Furrow","Her Story Across the Ramayana","How Sita Is Depicted","The Earth-Born and Her Return","Vivaha Panchami and Days of Honor","Stotras in Praise of Janaki"],
@@ -290,7 +290,7 @@ export const DEITIES: Deity[] = [
     description:
       "The fierce manifestation of Lord Shiva associated with annihilation. Guardian deity of Kashi and protector from evil.",
     iconName: "Skull",
-    color: "#1B1B2F",
+    color: "var(--deity-1b1b2f, #26142a)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Bhairava",
     wikidataUrl: "https://www.wikidata.org/wiki/Q798541",
     essayHeadings: ["The Guardian Who Carries a Skull","Born From Shiva's Wrath","Why Kashi Cannot Do Without Him","The Tantric Lord of Time","How Devotees Keep His Watch","Hymns Sung at His Feet"],
@@ -304,7 +304,7 @@ export const DEITIES: Deity[] = [
     description:
       "The son of Shiva and Mohini (Vishnu). Worshipped primarily in South India, especially at Sabarimala temple in Kerala.",
     iconName: "Mountain",
-    color: "#1565C0",
+    color: "var(--deity-1565c0, #6b3a73)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Ayyappan",
     wikidataUrl: "https://www.wikidata.org/wiki/Q1113293",
     essayHeadings: ["The Forty-One Day Climb","A God Born of Two Gods","The Foundling of Pandalam","Sabarimala and the Eighteen Steps","The Vow of the Black-Clad","The Songs of the Pilgrim Road"],
@@ -318,7 +318,7 @@ export const DEITIES: Deity[] = [
     description:
       "The Lord of the Universe worshipped at Puri. A form of Vishnu/Krishna celebrated during the famous Rath Yatra.",
     iconName: "Globe",
-    color: "#F57F17",
+    color: "var(--deity-f57f17, #8a6a2f)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Jagannath",
     wikidataUrl: "https://www.wikidata.org/wiki/Q379408",
     essayHeadings: ["The Lord of the Universe at Puri","Sources of the Puri Tradition","The Unfinished Form with Great Round Eyes","The Triad and the Wooden Body","The Rath Yatra of Puri","Hymns to the Lord of Puri"],
@@ -332,7 +332,7 @@ export const DEITIES: Deity[] = [
     description:
       "The god of wealth and the divine treasurer. King of Yakshas and guardian of the north direction.",
     iconName: "Coins",
-    color: "#FFB300",
+    color: "var(--deity-ffb300, #8a6a2f)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Kubera",
     wikidataUrl: "https://www.wikidata.org/wiki/Q739527",
     essayHeadings: ["Guardian of the North and Keeper of Wealth","His Place in the Epics","The Stout Lord and His Mongoose","Lord of the Yakshas and the City of Alaka","Worship for Prosperity","Mantras and Recitations for Kubera"],
@@ -346,7 +346,7 @@ export const DEITIES: Deity[] = [
     description:
       "The physician of the gods and father of Ayurveda. Emerged during the churning of the ocean with the pot of amrit.",
     iconName: "Stethoscope",
-    color: "#00695C",
+    color: "var(--deity-00695c, #66486d)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Dhanvantari",
     wikidataUrl: "https://www.wikidata.org/wiki/Q1228057",
     essayHeadings: ["The Pot That Rose From the Sea","Physician of the Immortals","Why Ayurveda Calls Him Its Source","The Lamp of Dhanteras","Healing Worship Old and New","Mantras and Hymns for Health"],
@@ -360,7 +360,7 @@ export const DEITIES: Deity[] = [
     description:
       "The goddess personification of the Gayatri Mantra. The mother of the Vedas and bestower of spiritual wisdom.",
     iconName: "Sun",
-    color: "#E65100",
+    color: "var(--deity-e65100, #7d5f26)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Gayatri",
     wikidataUrl: "https://www.wikidata.org/wiki/Q1498712",
     essayHeadings: ["The Mother of the Vedas","The Verse of the Rigveda","Five Faces and the Swan","The Goddess Behind the Mantra","Sandhya and the Sacred Thread","Hymns Built on the Gayatri"],
@@ -374,7 +374,7 @@ export const DEITIES: Deity[] = [
     description:
       "The sacred river goddess who descended from heaven. Purifier of sins and bestower of moksha.",
     iconName: "Waves",
-    color: "#0277BD",
+    color: "var(--deity-0277bd, #774740)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Ganga_in_Hinduism",
     wikidataUrl: "https://www.wikidata.org/wiki/Q469934",
     essayHeadings: ["A River With a Mother's Name","The Descent No One Could Hold","Daughter of the Mountain King","Caught in the Locks of Shiva","What the Water Is Believed to Do","Hymns Sung at the Ghats"],
@@ -388,7 +388,7 @@ export const DEITIES: Deity[] = [
     description:
       "The standing form of Lord Krishna worshipped at Pandharpur. Central deity of the Varkari tradition in Maharashtra.",
     iconName: "Footprints",
-    color: "#4A148C",
+    color: "var(--deity-4a148c, #4f2f2a)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Vithoba",
     wikidataUrl: "https://www.wikidata.org/wiki/Q1159007",
     essayHeadings: ["The God Who Waits on a Brick","Krishna Standing in Pandharpur","The Saints Who Made Him Theirs","The Wari and the Long Walk","Devotion Without a Priest","The Abhangas and the Aarti"],
@@ -402,7 +402,7 @@ export const DEITIES: Deity[] = [
     description:
       "The creator god in the Hindu trinity. Born from the cosmic golden egg and created all living beings.",
     iconName: "Sparkles",
-    color: "#D84315",
+    color: "var(--deity-d84315, #a8261c)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Brahma",
     wikidataUrl: "https://www.wikidata.org/wiki/Q182990",
     essayHeadings: ["Four Faces, One Lotus","Born From Vishnu's Navel","The Speaker of the Four Vedas","The Temple at Pushkar","Why His Shrines Are So Few","The Prayers That Carry His Name"],
@@ -416,7 +416,7 @@ export const DEITIES: Deity[] = [
     description:
       "The Vedic god of fire and divine messenger. Carries offerings to the gods and is invoked in all Vedic rituals.",
     iconName: "Flame",
-    color: "#E53935",
+    color: "var(--deity-e53935, #a8261c)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Agni",
     wikidataUrl: "https://www.wikidata.org/wiki/Q506015",
     essayHeadings: ["The First Word of the Veda","Two Faces, Seven Tongues","The Mouth That Carries Offerings","Fire in Every Threshold","Where His Flame Still Burns","The Suktas and Mantras of Fire"],
@@ -430,7 +430,7 @@ export const DEITIES: Deity[] = [
     description:
       "The king of gods and lord of heaven (Svarga). God of rain, thunder, and storms in the Vedic tradition.",
     iconName: "Zap",
-    color: "#1976D2",
+    color: "var(--deity-1976d2, #8a534a)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Indra",
     wikidataUrl: "https://www.wikidata.org/wiki/Q15981",
     essayHeadings: ["The Thunder-Wielding King","How the Rigveda Sang of Him","Vritra and the Release of the Waters","Lord of Svarga and the Rains","A King Who Could Be Humbled","Hymns and Stotras to Indra"],
@@ -444,7 +444,7 @@ export const DEITIES: Deity[] = [
     description:
       "The god of wind and breath of life (Prana). Father of Hanuman and Bhima, worshipped for vitality and strength.",
     iconName: "Wind",
-    color: "#78909C",
+    color: "var(--deity-78909c, #6f6577)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Vayu",
     wikidataUrl: "https://www.wikidata.org/wiki/Q500669",
     essayHeadings: ["The God You Cannot See","Breath, Prana, and the Living Body","Father of Hanuman and Bhima","An Old Vedic Companion of Indra","Mukhyaprana in the Dvaita Path","Stutis and Stotras of the Wind"],
@@ -458,7 +458,7 @@ export const DEITIES: Deity[] = [
     description:
       "The saint of Shirdi who preached unity of all religions. Revered as a manifestation of the divine by millions.",
     iconName: "Heart",
-    color: "#E65100",
+    color: "var(--deity-e65100, #7d5f26)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Sai_Baba_of_Shirdi",
     wikidataUrl: "https://www.wikidata.org/wiki/Q309450",
     essayHeadings: ["The Faqir Under the Neem Tree","Sabka Malik Ek","The Dhuni and Its Sacred Ash","Thursdays at Shirdi","The Satcharitra and a Saint Remembered","Aartis and Stotras of Sai"],
@@ -472,7 +472,7 @@ export const DEITIES: Deity[] = [
     description:
       "The Vedic god of righteousness and lord of dharma. Witness of all karmas, judge of departed souls, and brother of the river goddess Yamuna. Invoked during Bhai Dooj (Yama Dwitiya), Pitru Paksha, and rituals seeking dharmic guidance.",
     iconName: "Scale",
-    color: "#3E2723",
+    color: "var(--deity-3e2723, #46330f)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Yama_(Hinduism)",
     wikidataUrl: "https://www.wikidata.org/wiki/Q132638",
     essayHeadings: ["The First to Die","Dharmaraja and the Ledger of Deeds","Son of the Sun, Lord of the South","What Nachiketa Asked Him","The Messengers and the Buffalo Mount","Stotras Recited Before Yama"],
@@ -486,7 +486,7 @@ export const DEITIES: Deity[] = [
     description:
       "Goddess Savitri, consort of Lord Brahma and one of the Pancha-Prakriti devis in the Brahma Vaivarta Purana. The pativrata ideal whose devotion brought her husband Satyavan back from Yama. Worshipped during Vat Savitri Vrat for marital harmony and the longevity of one's husband.",
     iconName: "Crown",
-    color: "#B8860B",
+    color: "var(--deity-b8860b, #7d5f26)",
     wikipediaUrl: "https://en.wikipedia.org/wiki/Savitri_(goddess)",
     wikidataUrl: "https://www.wikidata.org/wiki/Q3473538",
     essayHeadings: ["The Woman Who Argued With Death","A Princess Who Chose a Doomed Husband","The Day Yama Came","Outwitting the Lord of the Dead","Savitri and the Solar Name","Vrats and Stotras in Her Memory"],

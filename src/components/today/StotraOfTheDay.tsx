@@ -1,12 +1,13 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo } from "react";
 import Link from "next/link";
 import type { StotraOfTheDayCard } from "@/types";
 import type { SOTDCalendar } from "@/lib/today-data";
 import { DEITIES } from "@/data/deities";
 import { CategoryIcon } from "@/components/ui/CategoryIcon";
 import { currentISTDailySeed } from "@/lib/today-client";
+import { useClientValue } from "@/lib/use-client-value";
 
 interface Props {
   calendar: SOTDCalendar;
@@ -21,10 +22,7 @@ interface Props {
  * 930 candidates. See getSOTDCalendar() in lib/today-data.ts.
  */
 export function StotraOfTheDay({ calendar }: Props) {
-  const [seed, setSeed] = useState<number | null>(null);
-  useEffect(() => {
-    setSeed(currentISTDailySeed());
-  }, []);
+  const seed = useClientValue<number>(currentISTDailySeed);
 
   const sotd = useMemo<StotraOfTheDayCard | null>(() => {
     if (seed == null) return calendar.fallback;
@@ -44,7 +42,7 @@ export function StotraOfTheDay({ calendar }: Props) {
         <div
           className="absolute inset-0"
           style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='%23DAA520' stroke-width='0.5'/%3E%3C/svg%3E")`,
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='%23b08d57' stroke-width='0.5'/%3E%3C/svg%3E")`,
             backgroundSize: "60px 60px",
           }}
         />
@@ -55,7 +53,7 @@ export function StotraOfTheDay({ calendar }: Props) {
           <div>
             <div className="flex items-center gap-3 mb-8">
               <div className="w-8 h-[2px] bg-saffron" />
-              <span className="text-saffron-ink text-xs font-bold uppercase tracking-[0.2em]">
+              <span className="text-saffron-light text-xs font-bold uppercase tracking-[0.2em]">
                 Stotra of the Day
               </span>
             </div>
@@ -63,7 +61,7 @@ export function StotraOfTheDay({ calendar }: Props) {
             <h3 className="font-serif text-4xl md:text-5xl lg:text-[3.5rem] font-bold text-white leading-[1.15] mb-2">
               {sotd.titleEn}
             </h3>
-            <p className="devanagari-heading text-2xl md:text-3xl mb-8" style={{ color: "#A85200" }}>
+            <p className="devanagari-heading text-2xl md:text-3xl mb-8" style={{ color: "var(--color-saffron)" }}>
               {sotd.title}
             </p>
 
@@ -85,7 +83,7 @@ export function StotraOfTheDay({ calendar }: Props) {
             <div className="flex flex-col sm:flex-row items-start gap-3">
               <Link
                 href={`/stotra/${sotd.slug}`}
-                className="group inline-flex items-center gap-2 bg-gradient-to-r from-saffron to-orange text-white font-semibold px-7 py-3.5 rounded-xl hover:shadow-glow-gold transition-all duration-300 text-sm"
+                className="group inline-flex items-center gap-2 bg-gradient-to-r from-gold to-saffron text-brand-dark font-semibold px-7 py-3.5 rounded-xl hover:shadow-glow-gold transition-all duration-300 text-sm"
               >
                 Read Full Stotra
                 <span className="group-hover:translate-x-1 transition-transform duration-200">&rarr;</span>
@@ -113,7 +111,7 @@ export function StotraOfTheDay({ calendar }: Props) {
                 )}
                 <div>
                   <p className="text-white font-serif text-2xl font-bold">{sotdDeity?.name}</p>
-                  <p className="text-white/50 text-sm">{sotdDeity?.nameHi}</p>
+                  <p className="text-white/70 text-sm">{sotdDeity?.nameHi}</p>
                 </div>
               </div>
               <p className="text-white/60 text-sm leading-relaxed line-clamp-2">
@@ -123,7 +121,7 @@ export function StotraOfTheDay({ calendar }: Props) {
 
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-saffron/20 backdrop-blur-sm rounded-2xl border border-saffron/20 p-5">
-                <p className="text-saffron-ink text-3xl font-bold font-serif">{sotd.verseCount}</p>
+                <p className="text-saffron-light text-3xl font-bold font-serif">{sotd.verseCount}</p>
                 <p className="text-white/60 text-xs mt-1">Sacred verses</p>
               </div>
               <div className="bg-white/[0.07] backdrop-blur-sm rounded-2xl border border-white/[0.1] p-5">
@@ -136,10 +134,10 @@ export function StotraOfTheDay({ calendar }: Props) {
             </div>
 
             <div className="bg-white/[0.05] backdrop-blur-sm rounded-2xl border border-white/[0.08] p-6">
-              <p className="devanagari text-saffron-ink/80 text-base leading-[2] italic line-clamp-4">
+              <p className="devanagari text-saffron-light text-base leading-[2] italic line-clamp-4">
                 &ldquo;{firstVerses}&rdquo;
               </p>
-              <p className="text-saffron-ink text-xs font-medium mt-3">&mdash; {sotd.source}</p>
+              <p className="text-saffron-light text-xs font-medium mt-3">&mdash; {sotd.source}</p>
             </div>
           </div>
         </div>

@@ -3,7 +3,9 @@ import { Clock, BookOpen } from "lucide-react";
 import type { StotraCardSummary } from "@/types";
 import { getDeityById } from "@/data/deities";
 
-export function StotraCard({ stotra }: { stotra: StotraCardSummary }) {
+/** `level` is the heading rank of the card title: 2 when the grid sits directly under the page H1, otherwise 3. */
+export function StotraCard({ stotra, level = 3 }: { stotra: StotraCardSummary; level?: 2 | 3 }) {
+  const Heading = level === 2 ? "h2" : "h3";
   const deity = getDeityById(stotra.deity);
 
   return (
@@ -13,9 +15,9 @@ export function StotraCard({ stotra }: { stotra: StotraCardSummary }) {
     >
       <div className="flex items-start justify-between gap-3 mb-3">
         <div className="min-w-0">
-          <h3 className="devanagari-heading text-lg text-brand group-hover:text-brand-light transition-colors leading-snug">
+          <Heading className="devanagari-heading text-lg text-brand group-hover:text-brand-light transition-colors leading-snug">
             {stotra.title}
-          </h3>
+          </Heading>
           <p className="text-sm text-text-light mt-0.5">{stotra.titleEn}</p>
         </div>
         {deity && (
@@ -41,7 +43,7 @@ export function StotraCard({ stotra }: { stotra: StotraCardSummary }) {
             {stotra.verseCount} verses
           </span>
         </div>
-        <span className="text-xs font-medium text-saffron-ink group-hover:text-orange transition-colors">
+        <span className="text-xs font-medium text-saffron-dark group-hover:text-brand transition-colors">
           Read &rarr;
         </span>
       </div>

@@ -89,7 +89,7 @@ export default function AllStotraPage() {
       {featured.length > 0 ? (
         <>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {featured.map((s) => <StotraCard key={s.slug} stotra={s} />)}
+            {featured.map((s) => <StotraCard key={s.slug} stotra={s} level={2} />)}
           </div>
 
           {rest.length > 0 && (

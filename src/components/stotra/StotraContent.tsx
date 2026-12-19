@@ -1,5 +1,6 @@
 "use client";
 
+import { buildQuickTakeaway } from "@/lib/quick-takeaway";
 import { useState } from "react";
 import {
   Clock,
@@ -142,6 +143,10 @@ export function StotraContent({ stotra, deity, companionStotras }: StotraContent
           <h2 className="font-serif text-sm font-semibold text-brand uppercase tracking-wider mb-3">
             Key Facts
           </h2>
+          <p className="text-sm text-text leading-relaxed mb-3">
+            <strong className="font-semibold text-brand">Quick Takeaway: </strong>
+            {buildQuickTakeaway(stotra, deity?.name ?? null)}
+          </p>
           <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm">
             {deity && (
               <div className="flex justify-between gap-3 border-b border-border-light/70 py-1">
@@ -225,7 +230,7 @@ export function StotraContent({ stotra, deity, companionStotras }: StotraContent
             className="w-full flex items-center justify-between bg-cream-mid rounded-xl px-5 py-4 border border-gold/20 hover:border-gold/40 transition-colors duration-200"
           >
             <div className="flex items-center gap-3">
-              <span className="w-8 h-8 rounded-lg bg-gold/10 flex items-center justify-center text-gold-ink font-serif font-bold text-sm">
+              <span className="w-8 h-8 rounded-lg bg-gold/10 flex items-center justify-center text-gold-dark font-serif font-bold text-sm">
                 V
               </span>
               <span className="font-serif font-semibold text-brand text-sm">
@@ -404,7 +409,7 @@ export function StotraContent({ stotra, deity, companionStotras }: StotraContent
             <ul className="space-y-2">
               {stotra.benefits.map((benefit, i) => (
                 <li key={i} className="flex items-start gap-2.5 text-sm text-text-light">
-                  <span className="text-gold-ink mt-0.5 text-xs">&#9733;</span>
+                  <span className="text-gold-dark mt-0.5 text-xs">&#9733;</span>
                   <span>{benefit}</span>
                 </li>
               ))}

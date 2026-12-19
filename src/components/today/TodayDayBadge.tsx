@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import type { DayId } from "@/types";
 import { getCurrentISTDayId } from "@/lib/today-client";
 import type { DayMeta } from "@/lib/today-data";
+import { useClientValue } from "@/lib/use-client-value";
 
 interface Props {
   days: DayMeta[];
@@ -24,10 +24,7 @@ interface Props {
  * because Next.js forbids passing them across the server → client boundary.
  */
 export function TodayDayBadge({ days, className, variant = "hindi-dot-name" }: Props) {
-  const [dayId, setDayId] = useState<DayId | null>(null);
-  useEffect(() => {
-    setDayId(getCurrentISTDayId());
-  }, []);
+  const dayId = useClientValue<DayId>(getCurrentISTDayId);
 
   const meta = dayId ? days.find((d) => d.id === dayId) : null;
   if (!meta) {

@@ -41,9 +41,9 @@ export function Footer() {
       {/* ── Ecosystem Strip ── */}
       <div className="bg-cream-dark border-t border-border">
         <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8 py-10">
-          <h3 className="text-center font-serif text-lg font-semibold text-brand mb-2">
+          <h2 className="text-center font-serif text-lg font-semibold text-brand mb-2">
             VastuCart Spiritual Ecosystem
-          </h3>
+          </h2>
           <p className="text-center text-sm text-text-muted mb-8 max-w-xl mx-auto">
             Your trusted destination for authentic spiritual services, tools, and products
           </p>
@@ -77,7 +77,7 @@ export function Footer() {
               <div className="flex items-center gap-3 mb-4">
                 <div className="relative w-9 h-9 overflow-hidden rounded-lg bg-white/10">
                   <Image
-                    src="/VastuCartFav.png"
+                    src="/VastuCartFav-heritage.png"
                     alt="VastuCart"
                     fill
                     className="object-contain p-0.5"
@@ -87,7 +87,7 @@ export function Footer() {
                   <span className="font-serif text-lg font-bold text-white">
                     Stotra
                   </span>
-                  <span className="block text-[10px] text-white/50 tracking-wider uppercase">
+                  <span className="block text-[10px] text-white/70 tracking-wider uppercase">
                     by VastuCart
                   </span>
                 </div>
@@ -116,9 +116,9 @@ export function Footer() {
 
             {/* Explore Links */}
             <div>
-              <h4 className="font-serif text-sm font-semibold text-white mb-4 tracking-wide uppercase">
+              <h3 className="font-serif text-sm font-semibold text-white mb-4 tracking-wide uppercase">
                 Explore
-              </h4>
+              </h3>
               <ul className="space-y-2.5">
                 {EXPLORE_LINKS.map((link) => (
                   <li key={link.href}>
@@ -135,9 +135,9 @@ export function Footer() {
 
             {/* Popular Stotras */}
             <div>
-              <h4 className="font-serif text-sm font-semibold text-white mb-4 tracking-wide uppercase">
+              <h3 className="font-serif text-sm font-semibold text-white mb-4 tracking-wide uppercase">
                 Popular Stotras
-              </h4>
+              </h3>
               <ul className="space-y-2.5">
                 {POPULAR_LINKS.map((link) => (
                   <li key={link.href}>
@@ -154,9 +154,9 @@ export function Footer() {
 
             {/* About */}
             <div>
-              <h4 className="font-serif text-sm font-semibold text-white mb-4 tracking-wide uppercase">
+              <h3 className="font-serif text-sm font-semibold text-white mb-4 tracking-wide uppercase">
                 About
-              </h4>
+              </h3>
               <ul className="space-y-2.5">
                 {ABOUT_LINKS.map((link) =>
                   link.external ? (
@@ -190,11 +190,11 @@ export function Footer() {
         <div className="border-t border-white/10">
           <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8 py-4">
             <div className="flex flex-col sm:flex-row items-center justify-between gap-2">
-              <p className="text-xs text-white/50">
+              <p className="text-xs text-white/70">
                 &copy; {new Date().getFullYear()} VastuCart. All rights
                 reserved.
               </p>
-              <p className="text-xs text-white/40">
+              <p className="text-xs text-white/70">
                 Made with devotion in India
               </p>
             </div>

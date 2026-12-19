@@ -53,10 +53,10 @@ export default function GitaPage() {
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-brand">
         <div className="absolute inset-0 opacity-[0.08]">
-          <div className="absolute inset-0" style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='%23DAA520' stroke-width='0.5'/%3E%3C/svg%3E")`, backgroundSize: "60px 60px" }} />
+          <div className="absolute inset-0" style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='%23b08d57' stroke-width='0.5'/%3E%3C/svg%3E")`, backgroundSize: "60px 60px" }} />
         </div>
         <div className="relative mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8 py-16 md:py-24">
-          <nav className="flex items-center gap-2 text-xs text-white/50 mb-8">
+          <nav className="flex items-center gap-2 text-xs text-white/70 mb-8">
             <Link href="/" className="hover:text-white/80 transition-colors">Home</Link>
             <span>/</span>
             <span className="text-white/80">Bhagavad Gita</span>
@@ -71,7 +71,7 @@ export default function GitaPage() {
               <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
                 Bhagavad Gita
               </h1>
-              <p className="devanagari-heading text-2xl md:text-3xl mb-6" style={{ color: '#A85200' }}>
+              <p className="devanagari-heading text-2xl md:text-3xl mb-6" style={{ color: 'var(--color-saffron)' }}>
                 श्रीमद्भगवद्गीता — सम्पूर्ण श्लोकार्थ सहित
               </p>
               <p className="text-white/70 text-base md:text-lg leading-relaxed max-w-2xl mb-8">
@@ -94,7 +94,7 @@ export default function GitaPage() {
                   <CategoryIcon type="deity" id="krishna" color="transparent" size="lg" className="!rounded-xl bg-white/10" />
                   <div>
                     <p className="text-white font-serif text-xl font-bold">Lord Krishna</p>
-                    <p className="text-white/50 text-sm">श्री कृष्ण</p>
+                    <p className="text-white/70 text-sm">श्री कृष्ण</p>
                   </div>
                 </div>
                 <p className="text-white/60 text-sm leading-relaxed">
@@ -155,7 +155,7 @@ export default function GitaPage() {
                   </div>
                   <div className="flex items-center justify-between mt-4 pt-3 border-t border-border-light">
                     <span className="text-xs text-text-muted">{ch.verseCount} verses</span>
-                    <span className="text-xs font-medium text-saffron-ink group-hover:text-orange transition-colors">
+                    <span className="text-xs font-medium text-saffron-dark group-hover:text-brand transition-colors">
                       Read Verse by Verse &rarr;
                     </span>
                   </div>

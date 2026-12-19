@@ -77,7 +77,7 @@ export default async function MantraMemberPage({
           <div className="h-1 bg-gradient-to-r from-brand via-gold to-saffron" />
           <div className="p-6 md:p-8">
             <header className="border-b border-border-light pb-6">
-              <p className="text-xs text-saffron-ink font-semibold uppercase tracking-[0.15em] mb-2">
+              <p className="text-xs text-saffron-dark font-semibold uppercase tracking-[0.15em] mb-2">
                 {axisMeta?.label ?? axis} Mantra
               </p>
               <h1 className="font-serif text-2xl md:text-3xl font-bold text-brand">{m.name.en} Mantra</h1>

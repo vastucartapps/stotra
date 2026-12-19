@@ -81,7 +81,7 @@ export default function Home() {
           <div
             className="absolute inset-0"
             style={{
-              backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='%23DAA520' stroke-width='0.8'/%3E%3C/svg%3E")`,
+              backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='%23b08d57' stroke-width='0.8'/%3E%3C/svg%3E")`,
               backgroundSize: "60px 60px",
             }}
           />
@@ -90,11 +90,11 @@ export default function Home() {
           <div className="text-center max-w-3xl mx-auto">
             <TodayDayBadge
               days={byDay.days}
-              className="text-saffron-ink text-sm font-semibold uppercase tracking-[0.2em] mb-4 block"
+              className="text-saffron-light text-sm font-semibold uppercase tracking-[0.2em] mb-4 block"
             />
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
               Sacred Hindu Prayers
-              <span className="block mt-2 gradient-text-gold-ink" style={{ WebkitTextFillColor: "transparent", backgroundImage: "linear-gradient(135deg, #DAA520, #FF9933)", WebkitBackgroundClip: "text" }}>
+              <span className="block mt-2 gradient-text-gold" style={{ WebkitTextFillColor: "transparent", backgroundImage: "linear-gradient(135deg, var(--color-gold), var(--color-saffron))", WebkitBackgroundClip: "text" }}>
                 & Divine Hymns
               </span>
             </h1>
@@ -118,7 +118,7 @@ export default function Home() {
               </Link>
             </div>
             {allStotras.length > 0 && (
-              <p className="mt-6 text-sm text-white/40">
+              <p className="mt-6 text-sm text-white/70">
                 {allStotras.length} stotras + {mantraCount} mantras across {DEITIES.length} deities
               </p>
             )}
@@ -129,7 +129,7 @@ export default function Home() {
           <svg viewBox="0 0 1440 60" fill="none" className="w-full">
             <path
               d="M0 60V20C360 50 720 0 1080 30C1260 45 1380 55 1440 60H0Z"
-              fill="#FFFBF5"
+              fill="var(--color-cream)"
             />
           </svg>
         </div>
@@ -159,7 +159,7 @@ export default function Home() {
                 Our sources are classical: the Shiva, Vishnu, Bhagavata, Devi Bhagavata,
                 Markandeya, and Skanda Puranas; the Vedic Samhitas; the Ramcharitmanas and Vinay
                 Patrika of Goswami Tulsidas; the stotra corpus of Adi Shankaracharya; and the
-                Agamic and Tantric literature. Where a text's provenance is uncertain we say so
+                Agamic and Tantric literature. Where a text&apos;s provenance is uncertain we say so
                 plainly rather than invent a citation. Every translation is editorial work by
                 VastuCart Editorial, sourced from the mula (root) text, not from secondary
                 aggregated collections.
@@ -315,7 +315,7 @@ export default function Home() {
                 <p className="text-sm text-text-light leading-relaxed mb-4">{t.summary}</p>
                 <Link
                   href={t.link}
-                  className="text-sm font-medium text-saffron-ink hover:text-orange transition-colors"
+                  className="text-sm font-medium text-saffron-dark hover:text-brand transition-colors"
                 >
                   {t.linkLabel} &rarr;
                 </Link>
@@ -333,10 +333,10 @@ export default function Home() {
             <Link
               href="/gita"
               className="group relative overflow-hidden rounded-2xl p-8 md:p-10 border-2 border-gold/20 hover:border-gold/50 hover:shadow-glow-gold transition-all duration-300"
-              style={{ background: 'linear-gradient(135deg, #013f47 0%, #01303a 100%)' }}
+              style={{ background: 'linear-gradient(135deg, var(--color-brand) 0%, var(--color-brand-dark) 100%)' }}
             >
               <div className="absolute inset-0 opacity-[0.07]">
-                <div className="absolute inset-0" style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='%23DAA520' stroke-width='0.6'/%3E%3C/svg%3E")`, backgroundSize: "60px 60px" }} />
+                <div className="absolute inset-0" style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='%23b08d57' stroke-width='0.6'/%3E%3C/svg%3E")`, backgroundSize: "60px 60px" }} />
               </div>
               <div className="absolute top-0 right-0 w-48 h-48 opacity-[0.04] pointer-events-none">
                 <img src="/images/deities/krishna.svg" alt="" role="presentation" className="w-full h-full" style={{ filter: 'brightness(0) invert(1)' }} />
@@ -344,15 +344,15 @@ export default function Home() {
               <div className="relative">
                 <div className="flex items-center gap-3 mb-5">
                   <div className="w-8 h-[2px] bg-gradient-to-r from-gold to-saffron" />
-                  <span className="text-xs font-bold uppercase tracking-[0.15em]" style={{ color: '#DAA520' }}>श्रीमद्भगवद्गीता</span>
+                  <span className="text-xs font-bold uppercase tracking-[0.15em]" style={{ color: 'var(--color-gold)' }}>श्रीमद्भगवद्गीता</span>
                 </div>
                 <h3 className="font-serif text-2xl md:text-3xl font-bold text-white mb-2 group-hover:text-gold-ink transition-colors duration-300">
                   Bhagavad Gita
                 </h3>
-                <p className="text-white/50 text-sm leading-relaxed mb-6 max-w-sm">
+                <p className="text-white/70 text-sm leading-relaxed mb-6 max-w-sm">
                   All 18 chapters of the divine song of Lord Krishna — 700 verses in Sanskrit with Hindi meaning and transliteration.
                 </p>
-                <span className="inline-flex items-center gap-2 text-sm font-semibold group-hover:gap-3 transition-all duration-200" style={{ color: '#DAA520' }}>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold group-hover:gap-3 transition-all duration-200" style={{ color: 'var(--color-gold)' }}>
                   Read All Chapters <span>&rarr;</span>
                 </span>
               </div>
@@ -362,10 +362,10 @@ export default function Home() {
             <Link
               href="/vrat-katha"
               className="group relative overflow-hidden rounded-2xl p-8 md:p-10 border-2 border-gold/20 hover:border-gold/50 hover:shadow-glow-gold transition-all duration-300"
-              style={{ background: 'linear-gradient(135deg, #013f47 0%, #01303a 100%)' }}
+              style={{ background: 'linear-gradient(135deg, var(--color-brand) 0%, var(--color-brand-dark) 100%)' }}
             >
               <div className="absolute inset-0 opacity-[0.07]">
-                <div className="absolute inset-0" style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='%23DAA520' stroke-width='0.6'/%3E%3C/svg%3E")`, backgroundSize: "60px 60px" }} />
+                <div className="absolute inset-0" style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='%23b08d57' stroke-width='0.6'/%3E%3C/svg%3E")`, backgroundSize: "60px 60px" }} />
               </div>
               <div className="absolute top-0 right-0 w-48 h-48 opacity-[0.04] pointer-events-none">
                 <img src="/images/festivals/diwali.svg" alt="" role="presentation" className="w-full h-full" style={{ filter: 'brightness(0) invert(1)' }} />
@@ -373,15 +373,15 @@ export default function Home() {
               <div className="relative">
                 <div className="flex items-center gap-3 mb-5">
                   <div className="w-8 h-[2px] bg-gradient-to-r from-gold to-saffron" />
-                  <span className="text-xs font-bold uppercase tracking-[0.15em]" style={{ color: '#DAA520' }}>व्रत कथा संग्रह</span>
+                  <span className="text-xs font-bold uppercase tracking-[0.15em]" style={{ color: 'var(--color-gold)' }}>व्रत कथा संग्रह</span>
                 </div>
                 <h3 className="font-serif text-2xl md:text-3xl font-bold text-white mb-2 group-hover:text-gold-ink transition-colors duration-300">
                   Vrat Katha
                 </h3>
-                <p className="text-white/50 text-sm leading-relaxed mb-6 max-w-sm">
+                <p className="text-white/70 text-sm leading-relaxed mb-6 max-w-sm">
                   Complete collection of Hindu fasting stories — 7 weekly vrats, 12-month festival kathas, and special occasion kathas in Hindi.
                 </p>
-                <span className="inline-flex items-center gap-2 text-sm font-semibold group-hover:gap-3 transition-all duration-200" style={{ color: '#DAA520' }}>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold group-hover:gap-3 transition-all duration-200" style={{ color: 'var(--color-gold)' }}>
                   Browse All Kathas <span>&rarr;</span>
                 </span>
               </div>
@@ -445,7 +445,7 @@ export default function Home() {
                 </p>
                 <p className="font-serif text-sm font-semibold text-text mt-1">{s.name}</p>
                 <p className="text-[11px] text-text-muted mt-2">{s.meta}</p>
-                <span className="text-xs font-medium text-saffron-ink group-hover:text-orange transition-colors mt-3 inline-block">
+                <span className="text-xs font-medium text-saffron-dark group-hover:text-brand transition-colors mt-3 inline-block">
                   Read {s.name} &rarr;
                 </span>
               </Link>
@@ -468,7 +468,7 @@ export default function Home() {
           <div className="text-center mb-10">
             <TodayDayBadge
               days={byDay.days}
-              className="text-saffron-ink text-sm font-semibold uppercase tracking-wider mb-2 block"
+              className="text-saffron-dark text-sm font-semibold uppercase tracking-wider mb-2 block"
             />
             <h2 className="font-serif text-3xl font-bold text-brand">
               Today&apos;s Recommended Stotras
@@ -540,7 +540,7 @@ export default function Home() {
                 <p className="text-sm text-text-muted leading-relaxed mb-3">
                   {site.description}
                 </p>
-                <span className="text-xs font-medium text-saffron-ink group-hover:text-orange transition-colors">
+                <span className="text-xs font-medium text-saffron-dark group-hover:text-brand transition-colors">
                   {site.tagline} &rarr;
                 </span>
               </a>

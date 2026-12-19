@@ -1,17 +1,14 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import type { DayId } from "@/types";
 import { DAYS } from "@/data/days";
 import { DEITIES } from "@/data/deities";
 import { getCurrentISTDayId } from "@/lib/today-client";
+import { useClientValue } from "@/lib/use-client-value";
 
 /** Renders the deity pill chips for the current IST day. */
 export function TodayDeitiesBadges() {
-  const [dayId, setDayId] = useState<DayId | null>(null);
-  useEffect(() => {
-    setDayId(getCurrentISTDayId());
-  }, []);
+  const dayId = useClientValue<DayId>(getCurrentISTDayId);
 
   if (!dayId) return <div className="h-7" aria-hidden suppressHydrationWarning />;
 

@@ -3,8 +3,8 @@
  * is unit-testable and shared by the page metadata.
  */
 
-export const MAX_TITLE = 70;
-export const MAX_DESCRIPTION = 160;
+export { MAX_TITLE, MAX_DESCRIPTION } from "./mantra-meta.ts";
+import { MAX_TITLE, MAX_DESCRIPTION } from "./mantra-meta.ts";
 const PDF_HOOK = " Free PDF download.";
 
 interface TitleInput {

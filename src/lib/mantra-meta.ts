@@ -8,7 +8,7 @@
  * Next (no .ts extension) and in the node test runner (needs one).
  */
 
-export const MAX_TITLE = 70;
+export const MAX_TITLE = 65;
 export const MAX_DESCRIPTION = 160;
 
 interface MantraMetaInput {

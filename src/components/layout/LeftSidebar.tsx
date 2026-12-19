@@ -20,18 +20,18 @@ export function LeftSidebar() {
       <div className="bg-white rounded-xl border border-border-light p-5">
         <div className="flex items-center gap-2 mb-4">
           <span className="w-2 h-2 rounded-full bg-saffron" />
-          <h3 className="font-serif text-sm font-semibold text-brand uppercase tracking-wider">
+          <p className="font-serif text-sm font-semibold text-brand uppercase tracking-wider">
             <TodayDayBadge days={byDay.days} variant="name-possessive" /> Stotras
-          </h3>
+          </p>
         </div>
         <TodaysStotrasGrid byDay={byDay} variant="sidebar-list" limit={5} />
       </div>
 
       {/* By Deity */}
       <div className="bg-white rounded-xl border border-border-light p-5">
-        <h3 className="font-serif text-sm font-semibold text-brand uppercase tracking-wider mb-4">
+        <p className="font-serif text-sm font-semibold text-brand uppercase tracking-wider mb-4">
           By Deity
-        </h3>
+        </p>
         <ul className="space-y-1">
           {DEITIES.map((deity) => (
             <li key={deity.id}>
@@ -56,9 +56,9 @@ export function LeftSidebar() {
       {/* Recently Added */}
       {recentStotras.length > 0 && (
         <div className="bg-white rounded-xl border border-border-light p-5">
-          <h3 className="font-serif text-sm font-semibold text-brand uppercase tracking-wider mb-4">
+          <p className="font-serif text-sm font-semibold text-brand uppercase tracking-wider mb-4">
             Recently Added
-          </h3>
+          </p>
           <ul className="space-y-2">
             {recentStotras.map((stotra) => (
               <li key={stotra.slug}>

@@ -1,11 +1,12 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo } from "react";
 import Link from "next/link";
 import type { DayId } from "@/types";
 import { getCurrentISTDayId } from "@/lib/today-client";
 import { StotraCard } from "@/components/stotra/StotraCard";
 import type { ByDayMap } from "@/lib/today-data";
+import { useClientValue } from "@/lib/use-client-value";
 
 interface Props {
   byDay: ByDayMap;
@@ -16,10 +17,7 @@ interface Props {
 }
 
 export function TodaysStotrasGrid({ byDay, limit, variant = "grid" }: Props) {
-  const [dayId, setDayId] = useState<DayId | null>(null);
-  useEffect(() => {
-    setDayId(getCurrentISTDayId());
-  }, []);
+  const dayId = useClientValue<DayId>(getCurrentISTDayId);
 
   const stotras = useMemo(() => {
     if (!dayId) return [];
@@ -71,7 +69,7 @@ export function TodaysStotrasGrid({ byDay, limit, variant = "grid" }: Props) {
                 </span>
                 <span className="text-xs text-text-muted">{stotra.verseCount} verses</span>
               </div>
-              <span className="text-xs font-medium text-saffron-ink group-hover:text-orange transition-colors">
+              <span className="text-xs font-medium text-saffron-dark group-hover:text-brand transition-colors">
                 Read &rarr;
               </span>
             </div>
@@ -102,7 +100,7 @@ export function TodaysStotrasGrid({ byDay, limit, variant = "grid" }: Props) {
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" suppressHydrationWarning>
       {stotras.map((s) => (
-        <StotraCard key={s.slug} stotra={s} />
+        <StotraCard key={s.slug} stotra={s} level={2} />
       ))}
     </div>
   );
