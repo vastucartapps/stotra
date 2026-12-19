@@ -134,7 +134,7 @@ export function StotraOfTheDay({ calendar }: Props) {
             </div>
 
             <div className="bg-white/[0.05] backdrop-blur-sm rounded-2xl border border-white/[0.08] p-6">
-              <p className="devanagari text-saffron/80 text-base leading-[2] italic line-clamp-4">
+              <p className="devanagari text-saffron-light text-base leading-[2] italic line-clamp-4">
                 &ldquo;{firstVerses}&rdquo;
               </p>
               <p className="text-saffron text-xs font-medium mt-3">&mdash; {sotd.source}</p>

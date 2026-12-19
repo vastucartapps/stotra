@@ -149,7 +149,7 @@ export default async function GitaChapterPage({
                   {verse.englishTranslation}
                 </p>
                 {/* Speaker */}
-                <span className="text-[10px] uppercase tracking-wider text-text-muted/70 mt-1 block">
+                <span className="text-[10px] uppercase tracking-wider text-text-muted mt-1 block">
                   {verse.speaker}
                 </span>
               </div>
