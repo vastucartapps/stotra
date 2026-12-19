@@ -21,10 +21,12 @@
 
   var STYLE_ID = "vcc-style"
   var CSS = [
-    ".vcc-root{box-sizing:border-box;font-family:var(--vcc-font,inherit);color:var(--vcc-fg,#201817);margin:24px 0}",
+    ".vcc-root{container-type:inline-size;box-sizing:border-box;font-family:var(--vcc-font,inherit);color:var(--vcc-fg,#201817);margin:var(--vcc-gap,24px) 0 var(--vcc-gap-b,var(--vcc-gap,24px))}",
     ".vcc-root *{box-sizing:border-box}",
     ".vcc-h{margin:0 0 12px;font-size:18px;line-height:1.3;font-weight:700;color:var(--vcc-fg,#201817)}",
-    ".vcc-list{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));margin:0;padding:0;list-style:none}",
+    ".vcc-list{display:grid;gap:12px;grid-template-columns:repeat(var(--vcc-cols,3),minmax(0,1fr));margin:0;padding:0;list-style:none}",
+    "@media (max-width:900px){.vcc-list{grid-template-columns:repeat(min(var(--vcc-cols,3),2),minmax(0,1fr))}}",
+    "@media (max-width:520px){.vcc-list{grid-template-columns:1fr}}",
     ".vcc-card{display:flex;flex-direction:column;background:var(--vcc-bg,#faf6ee);border:1px solid var(--vcc-line,#ddd2c2);border-radius:var(--vcc-radius,12px);overflow:hidden;min-width:0}",
     ".vcc-img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#f5f0e7}",
     ".vcc-b{display:flex;flex-direction:column;gap:6px;padding:12px;flex:1}",
@@ -37,15 +39,15 @@
     ".vcc-go{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 14px;border-radius:calc(var(--vcc-radius,12px) - 4px);background:var(--vcc-accent,#432326);color:var(--vcc-accent-fg,#f5f0e7);font-weight:700;font-size:14px;text-decoration:none;transition:filter .15s}",
     ".vcc-go:hover{filter:brightness(1.25)}",
     ".vcc-go:focus-visible{outline:3px solid #b08d57;outline-offset:2px}",
-    ".vcc-list-l .vcc-list{grid-template-columns:1fr}",
+    ".vcc-list-l .vcc-list,.vcc-wide .vcc-list{grid-template-columns:1fr}",
     ".vcc-list-l .vcc-card{flex-direction:row}.vcc-list-l .vcc-img{width:120px;aspect-ratio:1/1;flex:none}",
     ".vcc-button .vcc-list{grid-template-columns:repeat(auto-fit,minmax(200px,max-content))}",
     ".vcc-button .vcc-card{background:none;border:0}.vcc-button .vcc-img,.vcc-button .vcc-d,.vcc-button .vcc-k{display:none}.vcc-button .vcc-b{padding:0}",
-    ".vcc-wide .vcc-list{grid-template-columns:1fr}",
-    ".vcc-wide .vcc-card{flex-direction:row;align-items:center;background:var(--vcc-accent,#432326);border-color:var(--vcc-accent,#432326)}",
+        ".vcc-wide .vcc-card{flex-direction:row;align-items:center;background:var(--vcc-accent,#432326);border-color:var(--vcc-accent,#432326)}",
     ".vcc-wide .vcc-t,.vcc-wide .vcc-p,.vcc-wide .vcc-d,.vcc-wide .vcc-k{color:var(--vcc-accent-fg,#f5f0e7)}",
     ".vcc-wide .vcc-img{width:160px;aspect-ratio:4/3;flex:none}",
     ".vcc-wide .vcc-go{background:#d7bd91;color:#201817}",
+    "@container (max-width:340px){.vcc-img{aspect-ratio:16/10}.vcc-d{display:none}.vcc-h{font-size:15px}.vcc-t{font-size:14px}.vcc-b{padding:10px}}",
     "@media (max-width:520px){.vcc-wide .vcc-card,.vcc-list-l .vcc-card{flex-direction:column}.vcc-wide .vcc-img,.vcc-list-l .vcc-img{width:100%;aspect-ratio:4/3}}",
   ].join("\n")
 
@@ -99,6 +101,8 @@
       rootEl.appendChild(h)
     } else rootEl.setAttribute("aria-label", "Related from VastuCart")
     var ul = el(doc, "ul", "vcc-list")
+    var cols = Math.floor(Number(opts.columns || placement.columns))
+    if (cols >= 1 && cols <= 6) ul.style.setProperty("--vcc-cols", String(cols))
     var cta = opts.ctaText || placement.ctaText || ""
     items.forEach(function (it) {
       var href = safeUrl(it.url)
@@ -177,7 +181,7 @@
 
     var q = []
     function add(k, v) { if (v != null && v !== "") q.push(encodeURIComponent(k) + "=" + encodeURIComponent(v)) }
-    add("placement", o.placement); add("kinds", Array.isArray(o.kinds) ? o.kinds.join(",") : o.kinds); add("context", o.context)
+    add("placement", o.placement); add("kinds", Array.isArray(o.kinds) ? o.kinds.join(",") : o.kinds); add("context", o.context); add("topic", o.topic)
     add("limit", o.limit); add("exclude", Array.isArray(o.exclude) ? o.exclude.join(",") : o.exclude); add("path", path)
     var url = o.endpoint.replace(/\/$/, "") + "/" + encodeURIComponent(o.site) + (q.length ? "?" + q.join("&") : "")
 
@@ -188,7 +192,7 @@
         siteId = data.site_id
         var pid = (data.placement && data.placement.id) || ""
         shown = render(data, {
-          container: container, document: doc, style: o.style, heading: o.heading, ctaText: o.ctaText, locale: o.locale,
+          container: container, document: doc, style: o.style, columns: o.columns, heading: o.heading, ctaText: o.ctaText, locale: o.locale,
           onClick: function (it) { send([{ item_id: it.id, placement_id: pid, event_type: "click" }]); if (o.onEvent) o.onEvent("click", it) },
         })
         // An impression counts when at least half of the strip is actually on screen; no observer means it was drawn, so count it.

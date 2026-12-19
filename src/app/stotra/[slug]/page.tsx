@@ -207,12 +207,14 @@ export default async function StotraPage({
           {/* Main Content */}
           <div className="flex-1 min-w-0">
             <StotraContent stotra={stotra} deity={deity || null} companionStotras={companionStotras} />
+            {/* Prime slot: right before the FAQ. What shows here, and on which pages, is set in the ads console. */}
+            <NetworkRelated placement="stotra-related" topic={deity?.slug || stotra.deity} context={`${stotra.titleEn} ${deity?.name || ""}`.trim()} />
             <StotraFAQ faqs={stotraFAQs} stotraTitle={stotra.titleEn} />
-            <NetworkRelated context={`${stotra.titleEn} ${deity?.name || ""}`.trim()} />
           </div>
 
           {/* Right Sidebar - Hidden on mobile, shown on lg */}
           <div className="hidden lg:block w-72 flex-shrink-0">
+            <NetworkRelated placement="stotra-sidebar" compact topic={deity?.slug || stotra.deity} context={`${stotra.titleEn} ${deity?.name || ""}`.trim()} />
             <div className="sticky top-28">
               <Sidebar relatedStotras={relatedStotras} />
             </div>
