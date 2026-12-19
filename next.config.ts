@@ -47,7 +47,7 @@ const nextConfig: NextConfig = {
           {
             key: "Content-Security-Policy",
             value:
-              "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://*.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://sapi.vastucart.in https://store.vastucart.in https://stotra.vastucart.in https://www.google-analytics.com https://www.googletagmanager.com https://*.google.com; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://*.google.com https://*.google-analytics.com; frame-src 'self' https://www.google.com https://*.google.com; frame-ancestors 'none';",
+              "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://*.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://m.media-amazon.com https://images.unsplash.com https://consultations.vastucart.in https://sapi.vastucart.in https://store.vastucart.in https://stotra.vastucart.in https://www.google-analytics.com https://www.googletagmanager.com https://*.google.com; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://*.google.com https://*.google-analytics.com; frame-src 'self' https://www.google.com https://*.google.com; frame-ancestors 'none';",
           },
         ],
       },

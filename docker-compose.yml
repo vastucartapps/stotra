@@ -24,4 +24,5 @@ services:
       - OIDC_ISSUER=${OIDC_ISSUER:-https://one.vastucart.in/realms/vastucart}
       - OIDC_CLIENT_ID=stotra
       - OIDC_CLIENT_SECRET=${OIDC_CLIENT_SECRET:?set OIDC_CLIENT_SECRET in .env}
+      - ECOSYSTEM_API_KEY=${ECOSYSTEM_API_KEY:-}
     restart: unless-stopped

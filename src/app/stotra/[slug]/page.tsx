@@ -10,6 +10,7 @@ import { LeftSidebar } from "@/components/layout/LeftSidebar";
 import { Sidebar } from "@/components/layout/Sidebar";
 import { StotraContent } from "@/components/stotra/StotraContent";
 import { StotraFAQ } from "@/components/stotra/StotraFAQ";
+import { NetworkRelated } from "@/components/stotra/NetworkRelated";
 import type { Stotra, Deity, FAQItem } from "@/types";
 import { APP_URL, siteOpenGraph, siteTwitter } from "@/lib/seo-meta";
 
@@ -207,6 +208,7 @@ export default async function StotraPage({
           <div className="flex-1 min-w-0">
             <StotraContent stotra={stotra} deity={deity || null} companionStotras={companionStotras} />
             <StotraFAQ faqs={stotraFAQs} stotraTitle={stotra.titleEn} />
+            <NetworkRelated context={`${stotra.titleEn} ${deity?.name || ""}`.trim()} />
           </div>
 
           {/* Right Sidebar - Hidden on mobile, shown on lg */}
