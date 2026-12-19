@@ -4,36 +4,36 @@
 
 @theme {
   /* ── Brand Colors ── */
-  --color-brand: #013F47;
-  --color-brand-light: #025E6A;
-  --color-brand-dark: #012830;
-  --color-brand-muted: #034752;
+  --color-brand: #432326;
+  --color-brand-light: #52292e;
+  --color-brand-dark: #201817;
+  --color-brand-muted: #432326;
 
   /* ── Warm Accents ── */
-  --color-gold: #DAA520;
-  --color-gold-light: #F0C75E;
-  --color-gold-dark: #B8860B;
-  --color-saffron: #FF9933;
-  --color-saffron-light: #FFB366;
-  --color-saffron-dark: #E07800;
-  --color-orange: #C85103;
-  --color-orange-light: #E8751F;
+  --color-gold: #7a5d2f;
+  --color-gold-light: #b08d57;
+  --color-gold-dark: #7a5d2f;
+  --color-saffron: #b08d57;
+  --color-saffron-light: #d7bd91;
+  --color-saffron-dark: #7a5d2f;
+  --color-orange: #7a5d2f;
+  --color-orange-light: #b08d57;
 
   /* ── Backgrounds ── */
-  --color-cream: #FFFBF5;
-  --color-cream-mid: #FFF5E9;
-  --color-cream-dark: #F5EFE3;
-  --color-cream-deep: #EDE5D8;
+  --color-cream: #f5f0e7;
+  --color-cream-mid: #f6efe0;
+  --color-cream-dark: #f6efe0;
+  --color-cream-deep: #ede5d8;
 
   /* ── Text ── */
-  --color-text: #433B35;
-  --color-text-light: #6B5E54;
-  --color-text-muted: #7A6F65;
-  --color-text-on-dark: #FFFBF5;
+  --color-text: #433b35;
+  --color-text-light: #6b5e54;
+  --color-text-muted: #7a6f65;
+  --color-text-on-dark: #f5f0e7;
 
   /* ── Borders ── */
-  --color-border: #E8DDD4;
-  --color-border-light: #F0E8DE;
+  --color-border: #e8ddd4;
+  --color-border-light: #f0e8de;
 
   /* ── Typography ── */
   --font-serif: "Lora", Georgia, "Times New Roman", serif;
@@ -45,11 +45,11 @@
   --spacing-section-sm: 3rem;
 
   /* ── Shadows ── */
-  --shadow-card: 0 4px 24px rgba(1, 63, 71, 0.08);
-  --shadow-card-hover: 0 8px 40px rgba(1, 63, 71, 0.14);
-  --shadow-elevated: 0 12px 48px rgba(1, 63, 71, 0.12);
-  --shadow-glow-gold: 0 0 24px rgba(218, 165, 32, 0.2);
-  --shadow-glow-saffron: 0 0 24px rgba(255, 153, 51, 0.2);
+  --shadow-card: 0 4px 24px rgba(67, 35, 38, 0.08);
+  --shadow-card-hover: 0 8px 40px rgba(67, 35, 38, 0.14);
+  --shadow-elevated: 0 12px 48px rgba(67, 35, 38, 0.12);
+  --shadow-glow-gold: 0 0 24px rgba(122, 93, 47, 0.2);
+  --shadow-glow-saffron: 0 0 24px rgba(176, 141, 87, 0.2);
 
   /* ── Radius ── */
   --radius-sm: 0.375rem;
@@ -106,7 +106,7 @@ body {
 
 /* ── Subtle Diamond Pattern (matching vastucart.in/en/tools) ── */
 .pattern-zodiac {
-  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l30 30-30 30L0 30z' fill='%23104f55' fill-opacity='0.03'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l30 30-30 30L0 30z' fill='%2352292e' fill-opacity='0.03'/%3E%3C/svg%3E");
 }
 
 /* .pattern-zodiac-subtle removed (unused) */

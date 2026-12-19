@@ -4,8 +4,8 @@
   "description": "Sacred Hindu Prayers & Hymns - 500+ Stotras in Sanskrit & Hindi",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#F8F5EB",
-  "theme_color": "#341d38",
+  "background_color": "#F5F0E7",
+  "theme_color": "#432326",
   "icons": [
     {
       "src": "/favicon-16x16.png",

@@ -60,60 +60,60 @@ body{font-family:'Open Sans',sans-serif;color:#333;background:#fff;-webkit-print
 .page{max-width:780px;margin:0 auto;padding:30px 20px;position:relative}
 
 /* Header */
-.hdr{text-align:center;padding:0 0 18px;margin:0 0 18px;border-bottom:3px solid;border-image:linear-gradient(90deg,transparent 5%,#341D38 20%,#C4A16A 50%,#D0B07A 80%,transparent 95%) 1}
-.brand{font-family:'Lora',serif;font-size:16px;font-weight:700;color:#341D38;letter-spacing:1px}
+.hdr{text-align:center;padding:0 0 18px;margin:0 0 18px;border-bottom:3px solid;border-image:linear-gradient(90deg,transparent 5%,#432326 20%,#b08d57 50%,#c4a572 80%,transparent 95%) 1}
+.brand{font-family:'Lora',serif;font-size:16px;font-weight:700;color:#432326;letter-spacing:1px}
 .brand-s{font-size:9px;color:#999;text-transform:uppercase;letter-spacing:3px;display:block;margin-top:1px}
-.t-hi{font-family:'Noto Sans Devanagari',sans-serif;font-size:30px;font-weight:700;color:#341D38;margin:14px 0 4px;line-height:1.3}
+.t-hi{font-family:'Noto Sans Devanagari',sans-serif;font-size:30px;font-weight:700;color:#432326;margin:14px 0 4px;line-height:1.3}
 .t-en{font-family:'Lora',serif;font-size:19px;color:#555;font-style:italic;font-weight:400}
 .meta{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px;flex-wrap:wrap}
 .badge{font-size:10px;padding:3px 14px;border-radius:20px;color:#fff;font-weight:600;background:${dc}}
 .meta-i{font-size:10px;color:#888}
 
 /* Viniyog */
-.vin{background:#F8F5EB;border:1px solid #E8DFE3;border-radius:8px;padding:16px 18px;margin:16px 0;page-break-inside:avoid}
-.vin-h{font-family:'Lora',serif;font-size:13px;font-weight:600;color:#341D38;margin-bottom:10px;display:flex;align-items:center;gap:8px}
-.vin-i{color:#C4A16A;font-size:16px}
-.vin-sh{font-family:'Noto Sans Devanagari',sans-serif;font-size:12px;line-height:1.8;color:#444;background:#fff;border-radius:6px;padding:10px 14px;margin-bottom:10px;border-left:3px solid #C4A16A}
+.vin{background:#f5f0e7;border:1px solid #ddd2c2;border-radius:8px;padding:16px 18px;margin:16px 0;page-break-inside:avoid}
+.vin-h{font-family:'Lora',serif;font-size:13px;font-weight:600;color:#432326;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.vin-i{color:#b08d57;font-size:16px}
+.vin-sh{font-family:'Noto Sans Devanagari',sans-serif;font-size:12px;line-height:1.8;color:#444;background:#fff;border-radius:6px;padding:10px 14px;margin-bottom:10px;border-left:3px solid #b08d57}
 .vin-g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
 .vin-r{font-family:'Noto Sans Devanagari',sans-serif;font-size:11px;color:#444;background:#fff;border-radius:4px;padding:5px 8px}
 .vin-l{display:block;font-size:9px;color:#999;margin-bottom:1px}
 
 /* Sections */
 .sec{margin:20px 0}
-.sec-t{font-family:'Lora',serif;font-size:12px;font-weight:600;color:#341D38;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
-.sec-bar{width:4px;height:14px;background:#C4A16A;border-radius:2px;display:inline-block}
+.sec-t{font-family:'Lora',serif;font-size:12px;font-weight:600;color:#432326;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.sec-bar{width:4px;height:14px;background:#b08d57;border-radius:2px;display:inline-block}
 
 /* Two-column layout for text */
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:6px}
 .col{border-radius:8px;padding:16px 18px;border:1px solid #eee}
-.col-l{background:#FAFAFA}
-.col-r{background:#F8F5EB}
+.col-l{background:#fafafa}
+.col-r{background:#f5f0e7}
 .col-t{font-family:'Lora',serif;font-size:9px;font-weight:600;color:#999;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px}
 .dev{font-family:'Noto Sans Devanagari',sans-serif;font-size:13px;line-height:2;color:#333}
 .trl{font-family:'Open Sans',sans-serif;font-size:11px;line-height:2;color:#555;font-style:italic}
 
 /* Single column fallback */
-.one-col{background:#FAFAFA;border-radius:8px;padding:18px 20px;border:1px solid #eee;margin-top:6px}
+.one-col{background:#fafafa;border-radius:8px;padding:18px 20px;border:1px solid #eee;margin-top:6px}
 .one-col .dev{font-size:14px;line-height:2.2}
 
 /* Meaning */
-.mng{font-family:'Noto Sans Devanagari',sans-serif;font-size:11px;line-height:1.8;color:#555;background:#FAFAFA;border-radius:8px;padding:14px 18px;border:1px solid #eee;margin-top:6px}
+.mng{font-family:'Noto Sans Devanagari',sans-serif;font-size:11px;line-height:1.8;color:#555;background:#fafafa;border-radius:8px;padding:14px 18px;border:1px solid #eee;margin-top:6px}
 
 /* Benefits */
 .ben-g{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px}
 .ben{font-size:11px;color:#555;padding:3px 0}
 
 /* Footer */
-.ftr{margin-top:24px;padding-top:14px;text-align:center;border-top:2px solid;border-image:linear-gradient(90deg,transparent 5%,#341D38 20%,#C4A16A 50%,#D0B07A 80%,transparent 95%) 1}
-.ftr-b{font-family:'Lora',serif;font-size:13px;font-weight:600;color:#341D38}
+.ftr{margin-top:24px;padding-top:14px;text-align:center;border-top:2px solid;border-image:linear-gradient(90deg,transparent 5%,#432326 20%,#b08d57 50%,#c4a572 80%,transparent 95%) 1}
+.ftr-b{font-family:'Lora',serif;font-size:13px;font-weight:600;color:#432326}
 .ftr-links{display:flex;align-items:center;justify-content:center;gap:10px;margin:6px 0;flex-wrap:wrap}
-.ftr-l{font-size:9px;color:#341D38;text-decoration:none;padding:3px 12px;border:1px solid #ddd;border-radius:14px}
+.ftr-l{font-size:9px;color:#432326;text-decoration:none;padding:3px 12px;border:1px solid #ddd;border-radius:14px}
 .ftr-c{font-size:8px;color:#999;margin-top:6px}
 
 /* Fallback button (hidden in print) */
 .no-print{position:fixed;top:20px;right:20px;z-index:100}
-.print-btn{background:#341D38;color:#fff;border:none;padding:12px 28px;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;font-family:'Open Sans',sans-serif;box-shadow:0 4px 20px rgba(0,0,0,0.15)}
-.print-btn:hover{background:#4a2a4f}
+.print-btn{background:#432326;color:#fff;border:none;padding:12px 28px;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;font-family:'Open Sans',sans-serif;box-shadow:0 4px 20px rgba(0,0,0,0.15)}
+.print-btn:hover{background:#65363a}
 .print-hint{font-size:11px;color:#888;margin-top:8px;text-align:center}
 
 @media print{

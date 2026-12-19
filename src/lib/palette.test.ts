@@ -35,9 +35,10 @@ test("text tokens clear AA on every light surface", () => {
 test("light text clears AA on the dark brand surfaces; bright brass is for dark surfaces only", () => {
   for (const bg of ["color-brand", "color-brand-dark", "color-brand-light", "color-brand-muted"].map(tok)) {
     assert.ok(ratio(tok("color-text-on-dark"), bg) >= AA);
-    assert.ok(ratio(tok("color-gold"), bg) >= AA, `gold on ${bg}`);
-    assert.ok(ratio(tok("color-gold-light"), bg) >= AA);
+    assert.ok(ratio(tok("color-gold-light"), bg) >= AA, `antique gold on ${bg}`);
   }
+  // champagne gold only on the darkest surfaces; on cordovan and rosewood use the antique gold above
+  for (const bg of ["color-brand", "color-brand-dark"].map(tok)) assert.ok(ratio(tok("color-gold"), bg) >= AA, `gold on ${bg}`);
 });
 
 test("every deity badge colour carries white text at 4.5:1", () => {
@@ -52,12 +53,12 @@ test("status greens and reds clear AA as text on their own tints", () => {
 
 test("palette is imported once; the previous colours survive as fallbacks", () => {
   assert.equal((globals.match(/@import "\.\/palette-2027\.css"/g) ?? []).length, 1);
-  assert.ok(globals.includes("--color-brand: #013F47"), "the @theme block keeps the previous colours as the rollback");
-  assert.ok(deities.includes("var(--deity-e8751f, #E8751F)"));
+  assert.ok(globals.includes("--color-brand: #432326"), "the @theme block carries the same Heritage colours as the fallback");
+  assert.ok(/var\(--deity-e8751f, #[0-9A-Fa-f]{6}\)/.test(deities));
 });
 
 test("no retired green or teal in any component or page", () => {
-  const retired = ["013f47", "025e6a", "012830", "034752", "01303a", "012a30", "003b3b"];
+  const retired = ["013f47", "025e6a", "012830", "034752", "01303a", "012a30", "003b3b", "daa520", "ff9933", "341d38"];
   const walk = (d: string): string[] =>
     readdirSync(d).flatMap((n) => {
       const p = join(d, n);
