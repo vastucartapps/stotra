@@ -77,7 +77,7 @@ export function Footer() {
               <div className="flex items-center gap-3 mb-4">
                 <div className="relative w-9 h-9 overflow-hidden rounded-lg bg-white/10">
                   <Image
-                    src="/VastuCartFav.png"
+                    src="/VastuCartFav-heritage.png"
                     alt="VastuCart"
                     fill
                     className="object-contain p-0.5"

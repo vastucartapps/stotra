@@ -34,7 +34,7 @@ export default function AdminLoginPage() {
       <div className="w-full max-w-sm">
         <div className="text-center mb-8">
           <Image
-            src="/VastuCartFav.png"
+            src="/VastuCartFav-heritage.png"
             alt="VastuCart"
             width={48}
             height={48}
