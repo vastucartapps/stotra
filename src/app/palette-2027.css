@@ -124,3 +124,24 @@
   --deity-f57f17: #8a6a2f;
   --deity-ffb300: #8a6a2f;
 }
+
+/* No pure-white surfaces: cards, panels and inputs sit on warm cream; white stays for text on dark and translucent glass. */
+:root { --vc-surface: #faf6ee; --vc-surface-rgb: 250 246 238; }
+html .bg-white { background-color: var(--vc-surface); }
+html .bg-white\/95 { background-color: rgb(var(--vc-surface-rgb) / 0.95); }
+html .from-white { --tw-gradient-from: var(--vc-surface); }
+html .to-white { --tw-gradient-to: var(--vc-surface); }
+html .border-white { border-color: var(--vc-surface); }
+
+/* Cards never let the page pattern bleed through: translucent gradient or tint cards get an opaque cream base under them. */
+html [class*="bg-gradient-to-"][class*="rounded"][class*="border"],
+html [class*="rounded"][class*="border"][class*="bg-vedic/"],
+html [class*="rounded"][class*="border"][class*="bg-saffron/"],
+html [class*="rounded"][class*="border"][class*="bg-brand/"],
+html [class*="rounded"][class*="border"][class*="bg-gold/"],
+html [class*="rounded"][class*="border"][class*="bg-amber-50"],
+html [class*="rounded"][class*="border"][class*="bg-cream"],
+html [class*="rounded"][class*="border"][class*="-50/"],
+html [class*="rounded"][class*="border"][class*="-100/"] {
+  background-color: var(--vc-surface, #faf6ee);
+}
